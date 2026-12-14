@@ -167,3 +167,16 @@ export function productFactsForAssistant(): string {
   const team = TEAM.map((m) => `${m.name}, ${m.role}`).join("; ");
   return `${products}\n\nTEAM: ${team}.`;
 }
+
+/**
+ * Company details, from the Certificate of Incorporation issued by Companies
+ * House on 2 December 2026.
+ */
+export const COMPANY = {
+  legalName: "SupraCloud Limited",
+  number: "17614068",
+  jurisdiction: "England and Wales",
+  incorporated: "2026-12-02",
+} as const;
+
+export const COMPANY_LINE = `${COMPANY.legalName}, registered in ${COMPANY.jurisdiction}, company number ${COMPANY.number}`;

@@ -195,10 +195,11 @@ function clientHtml(d: {
           <table width="100%" cellpadding="0" cellspacing="0">
             <tr>
               <td style="font-size:12px;color:#94a3b8;line-height:1.8;">
-                <strong style="color:#64748b;">SupraCloud</strong><br>
+                <strong style="color:#64748b;">SupraCloud Limited</strong><br>
                 <a href="mailto:rk@supracloud.co.uk" style="color:#10B981;text-decoration:none;">rk@supracloud.co.uk</a>
                 &nbsp;&middot;&nbsp;
                 <a href="${SITE_URL}" style="color:#10B981;text-decoration:none;">supracloud.co.uk</a>
+                <br>Registered in England and Wales, company number 17614068
               </td>
               <td align="right" style="vertical-align:top;">
                 <p style="margin:0;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#10B981;">SUPRACLOUD</p>

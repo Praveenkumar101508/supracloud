@@ -29,3 +29,12 @@ describe("products", () => {
     for (const m of TEAM) expect(facts).toContain(m.name);
   });
 });
+
+describe("company", () => {
+  it("uses the details from the Certificate of Incorporation", () => {
+    const { COMPANY, COMPANY_LINE } = jest.requireActual("@/lib/products");
+    expect(COMPANY.legalName).toBe("SupraCloud Limited");
+    expect(COMPANY.number).toBe("17614068");
+    expect(COMPANY_LINE).toBe("SupraCloud Limited, registered in England and Wales, company number 17614068");
+  });
+});

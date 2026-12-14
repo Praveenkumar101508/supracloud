@@ -202,7 +202,7 @@ function clientEmailHtml(d: {
         </td></tr>
         <tr><td style="padding:0 40px 32px;">
           <p style="margin:0;font-size:12px;color:#94a3b8;">
-            <strong style="color:#64748b;">SupraCloud</strong> &nbsp;&middot;&nbsp;
+            <strong style="color:#64748b;">SupraCloud Limited</strong> (company no. 17614068) &nbsp;&middot;&nbsp;
             <a href="mailto:rk@supracloud.co.uk" style="color:#0070FF;text-decoration:none;">rk@supracloud.co.uk</a> &nbsp;&middot;&nbsp;
             <a href="${SITE_URL}" style="color:#0070FF;text-decoration:none;">supracloud.co.uk</a>
           </p>

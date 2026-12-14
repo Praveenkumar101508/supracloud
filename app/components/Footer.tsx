@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Mail, MessageCircle, ArrowRight } from "lucide-react";
+import { COMPANY_LINE } from "@/lib/products";
 
 const COLS = [
   {
@@ -108,7 +109,7 @@ export default function Footer() {
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pt-2">
           <div>
             <p className="text-xs text-gray-700">
-              © {new Date().getFullYear()} SupraCloud. All rights reserved.
+              © {new Date().getFullYear()} {COMPANY_LINE}. All rights reserved.
             </p>
             <p className="text-[10px] text-gray-800 mt-1">Powered by Nova AI · SupraCloud</p>
           </div>
