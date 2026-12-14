@@ -126,7 +126,7 @@ function clientHtml(d: {
 
         <tr><td style="background:linear-gradient(135deg,#0A192F 0%,#0d2137 100%);padding:32px 40px 28px;">
           <p style="margin:0 0 4px;font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#10B981;">SUPRACLOUD</p>
-          <p style="margin:0;font-size:13px;color:#94a3b8;font-weight:400;">Enterprise AI Agent Development &amp; IT Solutions</p>
+          <p style="margin:0;font-size:13px;color:#94a3b8;font-weight:400;">Matchr · IRA · IRA CARE</p>
         </td></tr>
 
         <tr><td style="padding:36px 40px 0;">
@@ -187,7 +187,7 @@ function clientHtml(d: {
 
           <p style="margin:0 0 6px;font-size:15px;color:#374151;">Talk soon,</p>
           <p style="margin:0 0 4px;font-size:15px;font-weight:700;color:#0A192F;">Praveen Kumar</p>
-          <p style="margin:0 0 32px;font-size:13px;color:#94a3b8;">Founder · SupraCloud &nbsp;|&nbsp; ex-IBM AI/ML Engineer</p>
+          <p style="margin:0 0 32px;font-size:13px;color:#94a3b8;">Technical Lead · SupraCloud &nbsp;|&nbsp; ex-IBM AI/ML Engineer</p>
           <hr style="border:none;border-top:1px solid #e2e8f0;margin-bottom:24px;">
         </td></tr>
 
@@ -230,7 +230,7 @@ function ownerHtml(d: {
 }) {
   const replySubject = encodeURIComponent(`Re: SupraCloud Discovery Call — confirming your slot`);
   const replyBody = encodeURIComponent(
-    `Hi ${d.name},\n\nThanks for your interest in SupraCloud.\n\nI'd like to confirm your discovery call for [DATE] at [TIME] GMT.\n\nYour Google Meet link: ${d.meetLink}\n\nI'll send a calendar invite shortly.\n\nBest,\nPraveen\nFounder · SupraCloud`
+    `Hi ${d.name},\n\nThanks for your interest in SupraCloud.\n\nI'd like to confirm your discovery call for [DATE] at [TIME] GMT.\n\nYour Google Meet link: ${d.meetLink}\n\nI'll send a calendar invite shortly.\n\nBest,\nPraveen\nSupraCloud`
   );
 
   return `<!DOCTYPE html>
@@ -299,11 +299,10 @@ function ownerHtml(d: {
 // ── Request schema ─────────────────────────────────────────────────────────────
 
 const INQUIRY_TYPES = [
-  "Banking AI Agent",
-  "Retail AI Agent",
-  "IT Staffing",
-  "Cloud Architecture",
-  "Enterprise Consultation",
+  "Matchr",
+  "IRA",
+  "IRA CARE",
+  "Working with us",
   "Other",
 ] as const;
 

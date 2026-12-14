@@ -4,10 +4,10 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Terms of Service | SupraCloud",
   description:
-    "SupraCloud Terms of Service — governing law England and Wales. Enterprise AI agent development, IT staffing, consultation, and talent services.",
+    "SupraCloud Terms of Service, governed by the laws of England and Wales.",
   openGraph: {
     title: "Terms of Service | SupraCloud",
-    description: "Terms governing SupraCloud's enterprise AI, IT staffing, and consultation services. Governed by the laws of England and Wales.",
+    description: "Terms governing use of the SupraCloud website. Governed by the laws of England and Wales.",
     url: "https://supracloud.co.uk/terms",
     siteName: "SupraCloud",
     locale: "en_GB",
@@ -29,7 +29,7 @@ export default function TermsPage() {
           <section>
             <h2 className="text-base font-semibold text-gray-900 mb-3">1. Acceptance of Terms</h2>
             <p>
-              By accessing our website at supracloud.co.uk or engaging with any SupraCloud service — including AI agent development, IT staffing, enterprise consultation, or talent programmes — you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our services or website.
+              By accessing our website at supracloud.co.uk or contacting SupraCloud, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our services or website.
             </p>
             <p className="mt-3">
               These terms constitute a binding agreement between you and <strong className="text-gray-800">SupraCloud Ltd</strong>, a company registered in England and Wales.
@@ -38,12 +38,11 @@ export default function TermsPage() {
 
           <section>
             <h2 className="text-base font-semibold text-gray-900 mb-3">2. Services</h2>
-            <p>SupraCloud Ltd provides the following categories of services:</p>
+            <p>This website describes the products SupraCloud builds:</p>
             <ul className="mt-3 space-y-2 list-disc list-inside marker:text-emerald-500">
-              <li><strong className="text-gray-800">AI Agent Development:</strong> Design, development, and deployment of production AI agents for banking, retail, and enterprise environments.</li>
-              <li><strong className="text-gray-800">IT Staffing &amp; Outsourcing:</strong> Placement of vetted technical professionals on contract, permanent, or project-based engagements.</li>
-              <li><strong className="text-gray-800">Enterprise IT Consultation:</strong> Technology advisory, architecture design, and digital transformation engagements.</li>
-              <li><strong className="text-gray-800">Talent Programmes:</strong> Industry training, placement year partnerships, and graduate internships.</li>
+              <li><strong className="text-gray-800">Matchr:</strong> an AI career assistant, provided at matchr.info under its own terms.</li>
+              <li><strong className="text-gray-800">IRA:</strong> a private AI assistant, in development and not yet available.</li>
+              <li><strong className="text-gray-800">IRA CARE:</strong> a companion for older people, in development and not yet available. It is not a medical device.</li>
             </ul>
             <p className="mt-3">
               The specific scope, deliverables, timelines, and commercial terms of any engagement are defined in a separate Statement of Work (SoW) or Service Agreement agreed between SupraCloud and the client prior to commencement of work.
@@ -51,9 +50,9 @@ export default function TermsPage() {
           </section>
 
           <section>
-            <h2 className="text-base font-semibold text-gray-900 mb-3">3. Enquiries and Discovery Calls</h2>
+            <h2 className="text-base font-semibold text-gray-900 mb-3">3. Enquiries and Calls</h2>
             <p>
-              Submitting a contact form or booking a discovery call does not constitute a contract for services. Services commence only upon execution of a signed Statement of Work or written confirmation of commercial terms. Discovery calls are provided at no charge and without obligation.
+              Submitting a contact form or booking a call does not constitute a contract for services. Services commence only upon execution of a signed Statement of Work or written confirmation of commercial terms. Calls are provided at no charge and without obligation.
             </p>
           </section>
 
@@ -77,7 +76,7 @@ export default function TermsPage() {
             <ul className="mt-3 space-y-2 list-disc list-inside marker:text-emerald-500">
               <li>All intellectual property in deliverables created specifically for a client engagement (custom agent code, configurations, documentation) transfers to the client upon full payment.</li>
               <li>SupraCloud retains all rights to its pre-existing methodologies, frameworks, tooling, and general knowledge.</li>
-              <li>Website content, design assets, and training programme materials remain the exclusive property of SupraCloud Ltd and may not be reproduced, distributed, or used commercially without written permission.</li>
+              <li>Website content and design assets remain the exclusive property of SupraCloud Ltd and may not be reproduced, distributed, or used commercially without written permission.</li>
             </ul>
           </section>
 
@@ -98,9 +97,6 @@ export default function TermsPage() {
               <li>SupraCloud shall not be liable for indirect, consequential, special, or incidental damages, including loss of profits, loss of data, or business interruption, howsoever caused.</li>
               <li>Nothing in these terms limits liability for death or personal injury caused by negligence, fraud, or any other liability that cannot be excluded by law.</li>
             </ul>
-            <p className="mt-3">
-              For talent programme and staffing services, SupraCloud does not guarantee specific employment or placement outcomes, which depend on market conditions, employer decisions, and individual performance outside our control.
-            </p>
           </section>
 
           <section>

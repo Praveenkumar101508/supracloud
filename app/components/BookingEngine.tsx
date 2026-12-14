@@ -21,11 +21,11 @@ interface DateOption {
 type Step = "date" | "time" | "details" | "confirmed";
 
 const TOPICS = [
-  "Banking AI Agents",
-  "Retail AI Agents",
-  "IT Staffing & Consultation",
-  "Talent Programme",
-  "General Enquiry",
+  "Matchr",
+  "IRA",
+  "IRA CARE",
+  "Working with us",
+  "General enquiry",
 ];
 
 function generateDateOptions(): DateOption[] {
@@ -368,7 +368,7 @@ export default function BookingEngine({ onClose }: BookingEngineProps) {
                 </>
               ) : (
                 <>
-                  Confirm Discovery Call
+                  Confirm call
                   <ChevronRight size={15} />
                 </>
               )}
@@ -386,7 +386,7 @@ export default function BookingEngine({ onClose }: BookingEngineProps) {
           <div className="w-16 h-16 rounded-2xl bg-[#0070FF]/10 border border-[#0070FF]/30 flex items-center justify-center mx-auto mb-6">
             <CheckCircle size={28} className="text-[#0070FF]" />
           </div>
-          <h3 className="text-2xl font-bold text-white mb-2">Discovery Call Confirmed</h3>
+          <h3 className="text-2xl font-bold text-white mb-2">Call confirmed</h3>
           <p className="text-white/50 text-sm mb-8">Check your inbox — a confirmation is on its way.</p>
 
           <div className="bg-white/[0.03] border border-white/10 rounded-2xl p-6 mb-6 text-left">

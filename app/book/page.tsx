@@ -1,13 +1,13 @@
 import BookingEngine from "@/app/components/BookingEngine";
 
 export const metadata = {
-  title: "Book a Discovery Call | SupraCloud",
+  title: "Book a call",
   description:
-    "Schedule a 30-minute strategy session with our solutions engineers. We'll map your workflows and scope a production AI agent deployment.",
+    "Book a 30-minute video call with the SupraCloud team about Matchr, IRA or IRA CARE.",
   openGraph: {
-    title: "Book a Discovery Call | SupraCloud",
+    title: "Book a call | SupraCloud",
     description:
-      "Book a 30-minute discovery call with SupraCloud. We'll map your support workflows and scope a production AI solution.",
+      "Book a 30-minute video call with the SupraCloud team.",
     url: "https://supracloud.co.uk/book",
     siteName: "SupraCloud",
     locale: "en_GB",
@@ -23,16 +23,15 @@ export default function Page() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_50%_at_50%_-20%,rgba(0,112,255,0.12),transparent)]" />
         <div className="relative max-w-2xl mx-auto text-center">
           <p className="text-[11px] font-bold uppercase tracking-widest text-[#0070FF] mb-4">
-            Discovery Call
+            Book a call
           </p>
           <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-white leading-[1.1] mb-5">
-            30 minutes that could
+            Talk to the
             <br />
-            <span className="text-[#0070FF]">change your operations</span>
+            <span className="text-[#0070FF]">SupraCloud team</span>
           </h1>
           <p className="text-white/50 text-lg leading-relaxed max-w-lg mx-auto">
-            Select a time that works for you. We&apos;ll scope your automation target and show you
-            exactly what SupraCloud can deploy in 6–10 weeks.
+            Pick a time for a 30-minute video call about Matchr, IRA, IRA CARE or working with us.
           </p>
         </div>
       </section>
@@ -47,7 +46,7 @@ export default function Page() {
       {/* Trust strip */}
       <section className="border-t border-white/5 py-10 px-6">
         <div className="max-w-2xl mx-auto flex flex-wrap items-center justify-center gap-8 text-xs text-white/30 font-medium">
-          <span>Google Meet · Encrypted</span>
+          <span>Google Meet</span>
           <span className="w-px h-4 bg-white/10" />
           <span>No commitment required</span>
           <span className="w-px h-4 bg-white/10" />

@@ -165,14 +165,22 @@ const nextConfig: NextConfig = {
   // ── Redirects (permanent 301) ──────────────────────────────────────────────
   async redirects() {
     return [
-      { source: "/solutions/supermarket",  destination: "/solutions/retail",   permanent: true },
-      { source: "/services/it-staffing",   destination: "/services/staffing",  permanent: true },
-      { source: "/careers/internships",    destination: "/talent/internships", permanent: true },
-      { source: "/careers/training",       destination: "/talent/programs",    permanent: true },
-      { source: "/internships",            destination: "/talent/internships", permanent: true },
-      { source: "/programs",               destination: "/talent/programs",    permanent: true },
-      { source: "/it-services",            destination: "/services/staffing",  permanent: true },
-      { source: "/ai-agents",              destination: "/solutions/banking",  permanent: true },
+      // Pages for services SupraCloud does not offer were removed; send old links somewhere useful.
+      { source: "/solutions/:path*",     destination: "/",        permanent: true },
+      { source: "/services/:path*",      destination: "/",        permanent: true },
+      { source: "/talent/:path*",        destination: "/about",   permanent: true },
+      { source: "/careers/:path*",       destination: "/about",   permanent: true },
+      { source: "/portal/:path*",        destination: "/",        permanent: true },
+      { source: "/portal",               destination: "/",        permanent: true },
+      { source: "/internships",          destination: "/about",   permanent: true },
+      { source: "/programs",             destination: "/about",   permanent: true },
+      { source: "/it-services",          destination: "/",        permanent: true },
+      { source: "/ai-agents",            destination: "/",        permanent: true },
+      { source: "/pricing",              destination: "/",        permanent: true },
+      { source: "/case-studies",         destination: "/#products", permanent: true },
+      { source: "/success-stories",      destination: "/#products", permanent: true },
+      { source: "/projects",             destination: "/#products", permanent: true },
+      { source: "/apply",                destination: "/contact", permanent: true },
     ];
   },
 

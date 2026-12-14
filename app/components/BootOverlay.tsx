@@ -5,12 +5,11 @@ import { Bot } from "lucide-react";
 import { useAIState } from "../context/AIState";
 
 const BOOT_LINES = [
-  "> Establishing encrypted connection [TLS 1.3]...",
-  "> Loading Nova AI agent runtime...",
-  "> Connecting to knowledge base [FCA · GDPR · ISO 27001]...",
-  "> Verifying compliance controls + RAG pipeline...",
-  "> Prompt injection hardening active...",
-  "> All systems operational. Nova is ready. ✓",
+  "> Loading SupraCloud...",
+  "> Matchr: live",
+  "> IRA: in development",
+  "> IRA CARE: in development",
+  "> Nova, our website assistant, is ready. ✓",
 ];
 
 export function BootOverlay() {
@@ -187,7 +186,7 @@ export function BootOverlay() {
             </AnimatePresence>
 
             <p style={{ marginTop: 20, fontSize: 11, color: "#374151", letterSpacing: "0.05em" }}>
-              Powered by Nova AI · Enterprise Platform · UK-Based · FCA Aligned
+              SupraCloud · Matchr · IRA · IRA CARE
             </p>
           </div>
         </motion.div>

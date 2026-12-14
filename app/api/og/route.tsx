@@ -5,8 +5,8 @@ export const runtime = "edge";
 
 export async function GET(req: NextRequest) {
   const { searchParams } = req.nextUrl;
-  const title    = searchParams.get("title")    || "Enterprise AI Agents for Banking & Retail";
-  const subtitle = searchParams.get("subtitle") || "Production-grade. FCA-compliant. Deployed in 6 weeks.";
+  const title    = searchParams.get("title")    || "AI that people can trust";
+  const subtitle = searchParams.get("subtitle") || "Matchr is live. IRA and IRA CARE are in development.";
   const tag      = searchParams.get("tag")      || "SupraCloud";
 
   return new ImageResponse(
@@ -121,9 +121,9 @@ export async function GET(req: NextRequest) {
         {/* Stats row */}
         <div style={{ display: "flex", gap: 48, alignItems: "center" }}>
           {[
-            { v: "72%",  l: "Query Deflection" },
-            { v: "6wk",  l: "To Production" },
-            { v: "99.9%", l: "Uptime SLA" },
+            { v: "Matchr",   l: "Live" },
+            { v: "IRA",      l: "In development" },
+            { v: "IRA CARE", l: "In development" },
           ].map((s) => (
             <div key={s.l} style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 4 }}>
               <span style={{ fontSize: 28, fontWeight: 900, color: "#00F5FF" }}>{s.v}</span>

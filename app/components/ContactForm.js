@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { Mail, MessageCircle, MapPin, Clock, ArrowRight, Calendar } from "lucide-react";
+import { Mail, MessageCircle, MapPin, ArrowRight, Calendar } from "lucide-react";
 
 export default function ContactForm() {
   const [status, setStatus] = useState("idle");
@@ -18,8 +18,7 @@ export default function ContactForm() {
       email: form.elements.namedItem("email")?.value,
       phone: form.elements.namedItem("phone")?.value,
       service: form.elements.namedItem("service")?.value,
-      budget: form.elements.namedItem("budget")?.value,
-      requirements: form.elements.namedItem("requirements")?.value,
+      message: form.elements.namedItem("requirements")?.value,
     };
     try {
       const res = await fetch("/api/contact", {
@@ -57,7 +56,7 @@ export default function ContactForm() {
             Start a Conversation
           </h1>
           <p className="text-slate-400 text-lg max-w-xl mx-auto">
-            We respond within 1 business day.
+            Ask about Matchr, IRA or IRA CARE, or tell us how you would like to work with us.
           </p>
         </div>
       </section>
@@ -80,7 +79,7 @@ export default function ContactForm() {
                     </div>
                     <p className="text-lg font-bold text-gray-900">Message received.</p>
                     <p className="text-sm text-gray-500 mt-2">
-                      We&apos;ll respond within 1 business day.
+                      We will reply by email.
                     </p>
                   </div>
                 ) : (
@@ -154,7 +153,7 @@ export default function ContactForm() {
                           htmlFor="c-service"
                           className="block text-sm font-medium text-gray-700 mb-1"
                         >
-                          Service interest *
+                          What is it about? *
                         </label>
                         <select
                           id="c-service"
@@ -162,33 +161,12 @@ export default function ContactForm() {
                           required
                           className="w-full px-4 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-400 bg-white"
                         >
-                          <option value="">Select a service…</option>
-                          <option value="Banking AI Agents">Banking AI Agents</option>
-                          <option value="Supermarket AI Agents">Supermarket AI Agents</option>
-                          <option value="IT Staffing">IT Staffing</option>
-                          <option value="IT Consultation">IT Consultation</option>
-                          <option value="Talent Programme">Talent Programme</option>
+                          <option value="">Choose one…</option>
+                          <option value="Matchr">Matchr</option>
+                          <option value="IRA">IRA</option>
+                          <option value="IRA CARE">IRA CARE</option>
+                          <option value="Working with us">Working with us</option>
                           <option value="Other">Other</option>
-                        </select>
-                      </div>
-                      <div>
-                        <label
-                          htmlFor="c-budget"
-                          className="block text-sm font-medium text-gray-700 mb-1"
-                        >
-                          Budget range
-                        </label>
-                        <select
-                          id="c-budget"
-                          name="budget"
-                          className="w-full px-4 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-400 bg-white"
-                        >
-                          <option value="">Prefer not to say</option>
-                          <option value="Under £25k">Under £25k</option>
-                          <option value="£25k–£100k">£25k–£100k</option>
-                          <option value="£100k–£500k">£100k–£500k</option>
-                          <option value="£500k+">£500k+</option>
-                          <option value="Prefer not to say">Prefer not to say</option>
                         </select>
                       </div>
                     </div>
@@ -198,14 +176,14 @@ export default function ContactForm() {
                         htmlFor="c-requirements"
                         className="block text-sm font-medium text-gray-700 mb-1"
                       >
-                        Requirements *
+                        Message *
                       </label>
                       <textarea
                         id="c-requirements"
                         name="requirements"
                         required
                         rows={5}
-                        placeholder="Describe your project, challenge, or question. The more context you give us, the more useful our reply will be."
+                        placeholder="Your question or message."
                         className="w-full px-4 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-400 resize-none"
                       />
                     </div>
@@ -238,16 +216,15 @@ export default function ContactForm() {
                 <div className="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center mb-4">
                   <Calendar size={18} className="text-emerald-400" />
                 </div>
-                <h3 className="font-bold text-white mb-2">Book a Discovery Call</h3>
+                <h3 className="font-bold text-white mb-2">Prefer to talk?</h3>
                 <p className="text-slate-400 text-sm leading-relaxed mb-5">
-                  Prefer to talk first? Book a 30-minute call with our team. We&apos;ll map
-                  your workflows and tell you honestly what AI can achieve.
+                  Book a 30-minute video call with us.
                 </p>
                 <Link
                   href="/book"
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-semibold text-white bg-emerald-500 hover:bg-emerald-600 transition-colors w-full justify-center"
                 >
-                  Schedule a Call <ArrowRight size={13} />
+                  Book a call <ArrowRight size={13} />
                 </Link>
               </div>
 
@@ -278,13 +255,7 @@ export default function ContactForm() {
                   <div className="w-8 h-8 rounded-lg bg-slate-50 border border-slate-100 flex items-center justify-center shrink-0">
                     <MapPin size={14} className="text-slate-500" />
                   </div>
-                  London, UK
-                </div>
-                <div className="flex items-center gap-3 text-sm text-gray-600">
-                  <div className="w-8 h-8 rounded-lg bg-slate-50 border border-slate-100 flex items-center justify-center shrink-0">
-                    <Clock size={14} className="text-slate-500" />
-                  </div>
-                  Response time: 1 business day
+                  UK
                 </div>
               </div>
             </div>

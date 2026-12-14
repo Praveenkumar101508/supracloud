@@ -3,37 +3,24 @@ import { Mail, MessageCircle, ArrowRight } from "lucide-react";
 
 const COLS = [
   {
-    heading: "Solutions",
+    heading: "Products",
     links: [
-      { label: "Banking AI Agents", href: "/solutions/banking" },
-      { label: "Retail AI Agents",  href: "/solutions/retail"  },
-    ],
-  },
-  {
-    heading: "Services",
-    links: [
-      { label: "Cloud Architecture", href: "/services/cloud-architecture" },
-      { label: "IT Staffing",        href: "/services/staffing"           },
-      { label: "Managed Services",   href: "/services/managed-services"   },
-      { label: "IT Consultation",    href: "/services/consultation"       },
-    ],
-  },
-  {
-    heading: "Academy",
-    links: [
-      { label: "Pricing",                href: "/pricing"             },
-      { label: "Graduate Internships",   href: "/talent/internships"  },
-      { label: "Training Programmes",    href: "/talent/programs"     },
-      { label: "Placement Partnerships", href: "/talent/partnerships" },
+      { label: "Matchr",   href: "/matchr"   },
+      { label: "IRA",      href: "/ira"      },
+      { label: "IRA CARE", href: "/ira-care" },
     ],
   },
   {
     heading: "Company",
     links: [
-      { label: "About",          href: "/about"    },
-      { label: "Contact",        href: "/contact"  },
-      { label: "Book a Call",    href: "/book"     },
-      { label: "Client Portal",  href: "/portal"   },
+      { label: "About",    href: "/about"   },
+      { label: "Team",     href: "/#team"   },
+      { label: "Contact",  href: "/contact" },
+    ],
+  },
+  {
+    heading: "Legal",
+    links: [
       { label: "Privacy Policy", href: "/privacy"  },
       { label: "Terms",          href: "/terms"    },
       { label: "Security",       href: "/security" },
@@ -84,19 +71,19 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-sm text-gray-600 max-w-xs leading-relaxed">
-              Production-grade AI agents for banking and retail.<br />Engineer-led. FCA-aware. UK-based.
+              A small UK team building AI products:<br />Matchr, IRA and IRA CARE.
             </p>
           </div>
 
-          <Link href="/book"
+          <Link href="/contact"
             className="inline-flex items-center gap-2 text-sm font-bold px-5 py-3 rounded-xl text-black shrink-0 transition-all duration-200 hover:scale-105"
             style={{ background: "#00F5FF", boxShadow: "0 0 24px rgba(0,245,255,0.4)" }}>
-            Book a Discovery Call <ArrowRight size={14} />
+            Get in touch <ArrowRight size={14} />
           </Link>
         </div>
 
         {/* Link columns */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-14">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-8 mb-14">
           {COLS.map(col => (
             <div key={col.heading}>
               <p className="text-xs font-bold tracking-widest uppercase mb-4"
@@ -114,25 +101,6 @@ export default function Footer() {
                 ))}
               </ul>
             </div>
-          ))}
-        </div>
-
-        {/* Compliance badges */}
-        <div className="flex flex-wrap items-center gap-2 mb-8 pb-8"
-          style={{ borderBottom: "1px solid rgba(255,255,255,0.04)" }}>
-          {[
-            { label: "FCA Aligned",  icon: "🏛" },
-            { label: "GDPR Ready",   icon: "🔒" },
-            { label: "ISO 27001",    icon: "✓"  },
-            { label: "SOC 2",        icon: "⚙"  },
-            { label: "UK Based",     icon: "🇬🇧" },
-            { label: "OWASP Top 10", icon: "🛡"  },
-          ].map((b) => (
-            <span key={b.label}
-              className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-semibold"
-              style={{ background: "rgba(0,245,255,0.05)", border: "1px solid rgba(0,245,255,0.15)", color: "rgba(0,245,255,0.6)" }}>
-              <span aria-hidden>{b.icon}</span>{b.label}
-            </span>
           ))}
         </div>
 

@@ -172,7 +172,7 @@ function clientEmailHtml(d: {
       <table width="580" cellpadding="0" cellspacing="0" style="max-width:580px;width:100%;background:#ffffff;border-radius:16px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,0.06);">
         <tr><td style="background:linear-gradient(135deg,#0A192F 0%,#0d2137 100%);padding:32px 40px 28px;">
           <p style="margin:0 0 4px;font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#0070FF;">SUPRACLOUD</p>
-          <p style="margin:0;font-size:13px;color:#94a3b8;">Enterprise AI · Confirmed Discovery Call</p>
+          <p style="margin:0;font-size:13px;color:#94a3b8;">Call confirmed</p>
         </td></tr>
         <tr><td style="padding:36px 40px 0;">
           <p style="margin:0 0 20px;font-size:16px;color:#1e293b;">Hi ${d.firstName},</p>
