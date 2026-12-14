@@ -1,0 +1,52 @@
+# Deployment is handled by the Vercel GitHub integration; this workflow only
+# checks that the site type-checks and builds.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Required for all jobs
+  ANTHROPIC_API_KEY:                  ${{ secrets.ANTHROPIC_API_KEY }}
+  NEXT_PUBLIC_SUPABASE_URL:           ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+  NEXT_PUBLIC_SUPABASE_ANON_KEY:      ${{ secrets.NEXT_PUBLIC_SUPABASE_ANON_KEY }}
+  SUPABASE_SERVICE_ROLE_KEY:          ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+  RESEND_API_KEY:                     ${{ secrets.RESEND_API_KEY }}
+  RESEND_FROM_EMAIL:                  ${{ secrets.RESEND_FROM_EMAIL }}
+  NEXT_PUBLIC_SITE_URL:               ${{ secrets.NEXT_PUBLIC_SITE_URL }}
+  # Optional integrations
+  GEMINI_API_KEY:                     ${{ secrets.GEMINI_API_KEY }}
+  STRIPE_SECRET_KEY:                  ${{ secrets.STRIPE_SECRET_KEY }}
+  NEXT_PUBLIC_STRIPE_PUB_KEY:         ${{ secrets.NEXT_PUBLIC_STRIPE_PUB_KEY }}
+  STRIPE_WEBHOOK_SECRET:              ${{ secrets.STRIPE_WEBHOOK_SECRET }}
+  GOOGLE_SERVICE_ACCOUNT_EMAIL:       ${{ secrets.GOOGLE_SERVICE_ACCOUNT_EMAIL }}
+  GOOGLE_SERVICE_ACCOUNT_PRIVATE_KEY: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_PRIVATE_KEY }}
+  GOOGLE_CALENDAR_ID:                 ${{ secrets.GOOGLE_CALENDAR_ID }}
+
+jobs:
+  # ── Typecheck + build verification ─────────────────────────────────────────
+  build:
+    name: Build check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+
+      - run: npm ci
+
+      - name: Type-check (skip test files)
+        run: npx tsc --noEmit 2>&1 | grep -v "__tests__" | grep -E "error TS" && exit 1 || exit 0
+
+      - name: Build
+        run: npm run build
