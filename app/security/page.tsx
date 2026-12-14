@@ -29,7 +29,7 @@ const SECTIONS = [
   },
   {
     title: "Reporting a vulnerability",
-    body: "If you find a security problem in this website or in any of our products, please email security@supracloud.co.uk. We will not take legal action against anyone who reports a problem to us in good faith.",
+    body: "If you find a security problem in this website or in any of our products, please email rk@supracloud.co.uk. We will not take legal action against anyone who reports a problem to us in good faith.",
   },
 ];
 
@@ -119,10 +119,10 @@ export default function SecurityPage() {
         <div className="max-w-xl mx-auto">
           <p className="text-white/35 text-sm mb-2">Security enquiries</p>
           <a
-            href="mailto:security@supracloud.co.uk"
+            href="mailto:rk@supracloud.co.uk"
             className="text-[#00F5FF] font-semibold hover:opacity-80 transition-opacity"
           >
-            security@supracloud.co.uk
+            rk@supracloud.co.uk
           </a>
         </div>
       </section>

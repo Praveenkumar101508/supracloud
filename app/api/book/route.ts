@@ -187,7 +187,7 @@ function clientHtml(d: {
 
           <p style="margin:0 0 6px;font-size:15px;color:#374151;">Talk soon,</p>
           <p style="margin:0 0 4px;font-size:15px;font-weight:700;color:#0A192F;">Praveen Kumar</p>
-          <p style="margin:0 0 32px;font-size:13px;color:#94a3b8;">Technical Lead · SupraCloud &nbsp;|&nbsp; ex-IBM AI/ML Engineer</p>
+          <p style="margin:0 0 32px;font-size:13px;color:#94a3b8;">Technical Lead · SupraCloud</p>
           <hr style="border:none;border-top:1px solid #e2e8f0;margin-bottom:24px;">
         </td></tr>
 
@@ -195,11 +195,10 @@ function clientHtml(d: {
           <table width="100%" cellpadding="0" cellspacing="0">
             <tr>
               <td style="font-size:12px;color:#94a3b8;line-height:1.8;">
-                <strong style="color:#64748b;">SupraCloud Ltd</strong><br>
+                <strong style="color:#64748b;">SupraCloud</strong><br>
                 <a href="mailto:rk@supracloud.co.uk" style="color:#10B981;text-decoration:none;">rk@supracloud.co.uk</a>
                 &nbsp;&middot;&nbsp;
                 <a href="${SITE_URL}" style="color:#10B981;text-decoration:none;">supracloud.co.uk</a>
-                <br>Registered in England &amp; Wales
               </td>
               <td align="right" style="vertical-align:top;">
                 <p style="margin:0;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#10B981;">SUPRACLOUD</p>

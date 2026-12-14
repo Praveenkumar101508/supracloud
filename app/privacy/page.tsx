@@ -29,12 +29,11 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-base font-semibold text-gray-900 mb-3">1. Data Controller</h2>
             <p>
-              SupraCloud Ltd (&ldquo;SupraCloud&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;, &ldquo;our&rdquo;) is the data controller responsible for your personal data. We are registered in England and Wales.
+              SupraCloud (&ldquo;SupraCloud&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;, &ldquo;our&rdquo;) is the data controller responsible for your personal data.
             </p>
             <p className="mt-3">
               <strong className="text-gray-800">Contact:</strong> rk@supracloud.co.uk<br />
-              <strong className="text-gray-800">Website:</strong> https://supracloud.co.uk<br />
-              <strong className="text-gray-800">ICO Registration:</strong> SupraCloud Ltd is registered with the Information Commissioner&rsquo;s Office (ICO) as required under UK data protection law.
+              <strong className="text-gray-800">Website:</strong> https://supracloud.co.uk
             </p>
           </section>
 
@@ -165,8 +164,7 @@ export default function PrivacyPage() {
               For any privacy-related queries, to exercise your rights, or to raise a concern:
             </p>
             <p className="mt-3">
-              <strong className="text-gray-800">SupraCloud Ltd</strong><br />
-              Registered in England &amp; Wales<br />
+              <strong className="text-gray-800">SupraCloud</strong><br />
               <a href="mailto:rk@supracloud.co.uk" className="text-emerald-600 hover:underline">rk@supracloud.co.uk</a>
             </p>
           </section>
