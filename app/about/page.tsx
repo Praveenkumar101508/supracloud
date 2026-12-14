@@ -19,7 +19,8 @@ export default function AboutPage() {
           <p className="text-xs font-bold uppercase tracking-widest text-[#00F5FF] mb-4">About SupraCloud</p>
           <h1 className="text-4xl sm:text-5xl font-black tracking-tight mb-6">We build AI products, and we say plainly where each one stands.</h1>
           <p className="text-white/60 text-lg leading-relaxed">
-            SupraCloud is a team of three. Our first product, Matchr, is live. Since then we have been building IRA
+            SupraCloud is a team of three. We incorporated as SupraCloud Limited in December 2026
+            (company number 17614068). Our first product, Matchr, is live. Since then we have been building IRA
             and IRA CARE. We have no enterprise clients and no case studies yet, and we would rather tell you that
             than invent them.
           </p>

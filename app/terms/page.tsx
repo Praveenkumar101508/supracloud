@@ -32,7 +32,7 @@ export default function TermsPage() {
               By accessing our website at supracloud.co.uk or contacting SupraCloud, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our services or website.
             </p>
             <p className="mt-3">
-              These terms constitute a binding agreement between you and <strong className="text-gray-800">SupraCloud</strong>.
+              These terms constitute a binding agreement between you and <strong className="text-gray-800">SupraCloud Limited</strong>, a company registered in England and Wales (company number 17614068).
             </p>
           </section>
 
@@ -76,7 +76,7 @@ export default function TermsPage() {
             <ul className="mt-3 space-y-2 list-disc list-inside marker:text-emerald-500">
               <li>All intellectual property in deliverables created specifically for a client engagement (custom agent code, configurations, documentation) transfers to the client upon full payment.</li>
               <li>SupraCloud retains all rights to its pre-existing methodologies, frameworks, tooling, and general knowledge.</li>
-              <li>Website content and design assets remain the exclusive property of SupraCloud and may not be reproduced, distributed, or used commercially without written permission.</li>
+              <li>Website content and design assets remain the exclusive property of SupraCloud Limited and may not be reproduced, distributed, or used commercially without written permission.</li>
             </ul>
           </section>
 
@@ -146,7 +146,8 @@ export default function TermsPage() {
               For queries regarding these Terms of Service:
             </p>
             <p className="mt-3">
-              <strong className="text-gray-800">SupraCloud</strong><br />
+              <strong className="text-gray-800">SupraCloud Limited</strong><br />
+              Registered in England and Wales, company number 17614068<br />
               <a href="mailto:rk@supracloud.co.uk" className="text-emerald-600 hover:underline">rk@supracloud.co.uk</a>
             </p>
           </section>

@@ -69,6 +69,8 @@ const jsonLd = {
       "@type": "Organization",
       "@id":   `${BASE_URL}/#organization`,
       name:    "SupraCloud",
+      legalName: "SupraCloud Limited",
+      foundingDate: "2026-12-02",
       url:     BASE_URL,
       logo:    { "@type": "ImageObject", url: `${BASE_URL}/api/og?tag=Logo` },
       address: { "@type": "PostalAddress", addressCountry: "GB" },

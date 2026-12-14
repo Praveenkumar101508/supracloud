@@ -26,8 +26,6 @@ const FORBIDDEN = [
   /IT Staffing/i,
   /Graduate Internship/i,
   /Talent Programme/i,
-  /SupraCloud Ltd/,
-  /Registered in England/i,
   /registered with the Information Commissioner/i,
   /ex-IBM/i,
   /security@supracloud/i,
