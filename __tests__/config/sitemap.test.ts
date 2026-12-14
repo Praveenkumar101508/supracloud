@@ -1,8 +1,14 @@
 import sitemap from "@/app/sitemap";
 
-it("lists only the home page and the privacy notice", () => {
-  expect(sitemap().map((e) => e.url)).toEqual([
-    "https://supracloud.co.uk/",
-    "https://supracloud.co.uk/privacy",
-  ]);
+describe("Sitemap", () => {
+  const paths = sitemap().map((e) => new URL(e.url).pathname);
+
+  it.each(["/", "/about", "/pricing", "/solutions/banking", "/solutions/retail", "/book", "/privacy", "/terms", "/security"])(
+    "includes %s",
+    (p) => expect(paths).toContain(p),
+  );
+
+  it.each(["/case-studies", "/success-stories", "/projects", "/programs"])("does not include %s", (p) =>
+    expect(paths).not.toContain(p),
+  );
 });
