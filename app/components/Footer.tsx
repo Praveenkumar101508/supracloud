@@ -5,6 +5,7 @@ const COLS = [
   {
     heading: "Solutions",
     links: [
+      { label: "IRA CARE",          href: "/solutions/care"    },
       { label: "Banking AI Agents", href: "/solutions/banking" },
       { label: "Retail AI Agents",  href: "/solutions/retail"  },
     ],

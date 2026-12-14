@@ -157,6 +157,11 @@ export default function AboutPage() {
                 <p className="text-xs font-semibold text-emerald-700 mb-2"><span className="sr-only">Status: </span>{p.status}</p>
                 <h3 className="text-base font-bold text-gray-900 mb-2">{p.name}</h3>
                 <p className="text-sm text-gray-500 leading-relaxed flex-1">{p.summary}</p>
+                {p.id === "ira-care" && (
+                  <Link href="/solutions/care" className="inline-flex items-center gap-1 mt-5 text-xs font-semibold text-emerald-600 hover:text-emerald-700 transition-colors">
+                    Explore IRA CARE <ArrowRight size={12} />
+                  </Link>
+                )}
                 {p.link && (
                   <a href={p.link.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 mt-5 text-xs font-semibold text-emerald-600 hover:text-emerald-700 transition-colors">
                     {p.link.label} <ArrowRight size={12} />

@@ -8,7 +8,7 @@ import {
   Building2, ShoppingCart,
   Cloud, Users, Settings,
   GraduationCap, BookOpen, Handshake,
-  ArrowRight, Zap,
+  ArrowRight, Zap, HeartPulse,
 } from "lucide-react";
 
 function NovaOrb({ size = 20 }: { size?: number }) {
@@ -38,6 +38,7 @@ function NovaOrb({ size = 20 }: { size?: number }) {
 type NavItem = { label: string; href: string; desc: string; icon: React.ReactNode; badge?: string };
 
 const solutions: NavItem[] = [
+  { label: "IRA CARE",          href: "/solutions/care",    desc: "Private AI companion watch for older people",          icon: <HeartPulse size={16} />, badge: "Featured" },
   { label: "Banking AI Agents", href: "/solutions/banking", desc: "Fraud triage, L1/L2 support & back-office automation", icon: <Building2 size={16} /> },
   { label: "Retail AI Agents",  href: "/solutions/retail",  desc: "Inventory, concierge & omnichannel support agents",   icon: <ShoppingCart size={16} />, badge: "24/7" },
 ];

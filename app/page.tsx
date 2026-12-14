@@ -170,6 +170,23 @@ export default function HomePage() {
             <NovaSphere state="idle" />
           </motion.div>
 
+          {/* Featured product */}
+          <motion.div
+            className="mb-3"
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.2 }}
+          >
+            <Link
+              href="/solutions/care"
+              className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold text-white hover:text-[#00F5FF] transition-colors"
+              style={{ background: "rgba(139,92,246,0.14)", border: "1px solid rgba(139,92,246,0.45)" }}
+            >
+              <span className="px-1.5 py-0.5 rounded-full bg-[#8B5CF6] text-[10px] text-white">Featured</span>
+              IRA CARE: private AI for older people →
+            </Link>
+          </motion.div>
+
           {/* Status badge */}
           <motion.div
             className="flex items-center gap-2 px-4 py-1.5 rounded-full mb-6 text-xs font-semibold text-[#00F5FF]"
@@ -315,11 +332,18 @@ export default function HomePage() {
                         </li>
                       ))}
                     </ul>
-                    {p.link && (
-                      <a href={p.link.href} className="text-sm font-semibold text-[#00F5FF] hover:underline">
-                        {p.link.label} →
-                      </a>
-                    )}
+                    <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+                      {p.id === "ira-care" && (
+                        <Link href="/solutions/care" className="inline-flex items-center px-4 py-2 rounded-lg text-sm font-bold text-black bg-[#00F5FF] hover:opacity-90">
+                          Explore IRA CARE →
+                        </Link>
+                      )}
+                      {p.link && (
+                        <a href={p.link.href} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-[#00F5FF] hover:underline">
+                          {p.link.label} →
+                        </a>
+                      )}
+                    </div>
                   </div>
                 </HolographicCard>
               </motion.div>
