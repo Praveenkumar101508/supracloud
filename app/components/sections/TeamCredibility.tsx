@@ -5,63 +5,62 @@ import { HolographicCard } from "@/app/components/ui/HolographicCard";
 import { GlowButton } from "@/app/components/ui/GlowButton";
 import { ExternalLink } from "lucide-react";
 
-function LinkedInIcon({ size = 12 }: { size?: number }) {
+function GitHubIcon({ size = 12 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden>
-      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/>
-      <circle cx="4" cy="4" r="2"/>
+      <path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/>
     </svg>
   );
 }
 
 const TEAM = [
   {
-    initials: "RK",
-    name: "Ravindra K.",
+    initials: "SP",
+    name: "Sravani Perni",
     role: "Founder & CEO",
     bg: "linear-gradient(135deg, #00F5FF22, #8B5CF622)",
     border: "rgba(0,245,255,0.3)",
     color: "#00F5FF",
     credentials: [
-      "Led AI deployments at Tier-1 UK banks",
-      "10+ years enterprise software delivery",
-      "LangGraph & RAG architecture specialist",
-      "FCA-regulated environment veteran",
+      "Safety and risk audit, and the safety report",
+      "Consent before monitoring and two-step sign-in",
+      "Tamper-evident access log and incident reports",
+      "Release safety and the safety gate",
     ],
-    linkedin: "https://www.linkedin.com/company/supracloud",
+    profile: "https://github.com/sravaniperni",
     badge: "Founder",
   },
   {
-    initials: "TL",
-    name: "Tech Lead",
-    role: "Principal AI Engineer",
+    initials: "PK",
+    name: "Praveen Kumar Kamineti",
+    role: "Technical Lead",
     bg: "linear-gradient(135deg, #8B5CF622, #0070FF22)",
     border: "rgba(139,92,246,0.3)",
     color: "#8B5CF6",
     credentials: [
-      "Ex AWS solutions architect",
-      "Multi-cloud AI infrastructure",
-      "RLHF & fine-tuning pipelines",
-      "Real-time agent orchestration",
+      "Product and platform architecture",
+      "Watch, phone and dashboard apps",
+      "Conversation and fall-detection models",
+      "OS layer and hardware prototypes",
     ],
-    linkedin: "https://www.linkedin.com/company/supracloud",
+    profile: "https://github.com/Praveenkumar101508",
     badge: "Engineering",
   },
   {
-    initials: "CD",
-    name: "Compliance Director",
-    role: "Head of Regulated Delivery",
+    initials: "UD",
+    name: "Uday Kumar Dandaveni",
+    role: "Technical Lead",
     bg: "linear-gradient(135deg, #10B98122, #00F5FF22)",
     border: "rgba(16,185,129,0.3)",
     color: "#10B981",
     credentials: [
-      "Former FCA-authorised firm senior manager",
-      "SMCR & Consumer Duty specialist",
-      "ISO 27001 lead implementer",
-      "AI governance framework author",
+      "Safety engine and independent watchdog",
+      "Fall follow-up, inactivity and escalation",
+      "Medication schedule and distress detection",
+      "Model health and end-to-end journeys",
     ],
-    linkedin: "https://www.linkedin.com/company/supracloud",
-    badge: "Compliance",
+    profile: "https://github.com/UdayKumar08",
+    badge: "Engineering",
   },
 ];
 
@@ -175,9 +174,9 @@ export function TeamCredibility() {
                     ))}
                   </ul>
 
-                  {/* LinkedIn link */}
+                  {/* Profile link */}
                   <a
-                    href={member.linkedin}
+                    href={member.profile}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-1.5 text-xs font-semibold transition-colors"
@@ -185,8 +184,8 @@ export function TeamCredibility() {
                     onMouseOver={(e) => (e.currentTarget.style.color = member.color)}
                     onMouseOut={(e) => (e.currentTarget.style.color = `${member.color}60`)}
                   >
-                    <LinkedInIcon size={12} />
-                    Connect on LinkedIn
+                    <GitHubIcon size={12} />
+                    View on GitHub
                     <ExternalLink size={10} />
                   </a>
                 </div>
