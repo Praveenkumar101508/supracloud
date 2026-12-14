@@ -1,182 +1,105 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { ADDRESS_LINE, COMPANY } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy",
-  description:
-    "SupraCloud Privacy Policy — how we collect, use, and protect your personal data in compliance with UK GDPR and the Data Protection Act 2018.",
-  openGraph: {
-    title: "Privacy Policy | SupraCloud",
-    description: "How SupraCloud collects, uses, and protects your personal data under UK GDPR.",
-    url: "https://supracloud.co.uk/privacy",
-    siteName: "SupraCloud",
-    locale: "en_GB",
-  },
-  alternates: { canonical: "https://supracloud.co.uk/privacy" },
+  title: "Privacy notice",
+  description: "How SupraCloud Limited uses the personal data you send us, and your rights under UK GDPR.",
+  alternates: { canonical: "/privacy" },
 };
 
+function H2({ children }: { children: React.ReactNode }) {
+  return <h2 className="mt-12 mb-4 text-2xl font-bold text-ink">{children}</h2>;
+}
+
+const link = "font-semibold text-teal underline";
+
 export default function PrivacyPage() {
+  const mail = <a href={`mailto:${COMPANY.email}`} className={link}>{COMPANY.email}</a>;
   return (
-    <div className="bg-slate-50 py-16">
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="mb-10">
-          <h1 className="text-3xl font-bold text-gray-900 mb-2">Privacy Policy</h1>
-          <p className="text-sm text-slate-400">Last updated: May 2026 &nbsp;·&nbsp; Effective immediately</p>
-        </div>
+    <article className="mx-auto max-w-3xl px-5 py-16 text-lg text-ink">
+      <h1 className="text-4xl font-bold tracking-tight">Privacy notice</h1>
+      <p className="mt-3 text-muted">Last updated: 14 December 2026</p>
 
-        <div className="bg-white rounded-xl border border-slate-100 shadow-sm p-8 space-y-10 text-sm text-gray-600 leading-relaxed">
+      <H2>Who we are</H2>
+      <p>
+        {COMPANY.legalName} (&ldquo;SupraCloud&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) is the
+        controller of the personal data described in this notice. We are registered in{" "}
+        {COMPANY.jurisdiction}, company number {COMPANY.number}. Our registered office is{" "}
+        {ADDRESS_LINE}. You can contact us at {mail}.
+      </p>
 
-          <section>
-            <h2 className="text-base font-semibold text-gray-900 mb-3">1. Data Controller</h2>
-            <p>
-              SupraCloud Limited (&ldquo;SupraCloud&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;, &ldquo;our&rdquo;) is the data controller responsible for your personal data. We are a private limited company registered in England and Wales, company number 17614068.
-            </p>
-            <p className="mt-3">
-              <strong className="text-gray-800">Contact:</strong> rk@supracloud.co.uk<br />
-              <strong className="text-gray-800">Website:</strong> https://supracloud.co.uk
-            </p>
-          </section>
+      <H2>What we collect</H2>
+      <p>This website has no forms, no accounts, no analytics and no tracking cookies. We collect:</p>
+      <ul className="mt-4 list-disc space-y-3 pl-6">
+        <li>
+          <strong>Messages you send us.</strong> If you email us or message us on WhatsApp, we receive
+          your name, your email address or phone number, and whatever you choose to write.
+        </li>
+        <li>
+          <strong>Basic technical data.</strong> Like any website, our hosting provider (Vercel)
+          receives technical details of each visit, such as your IP address and browser type, to
+          deliver the site and protect it from abuse.
+        </li>
+      </ul>
 
-          <section>
-            <h2 className="text-base font-semibold text-gray-900 mb-3">2. Data We Collect</h2>
-            <p>We collect personal data in the following contexts:</p>
-            <ul className="mt-3 space-y-2 list-disc list-inside marker:text-emerald-500">
-              <li><strong className="text-gray-800">Contact form:</strong> Name, company, email address, phone number, and message content submitted via our contact page.</li>
-              <li><strong className="text-gray-800">Booking form:</strong> Name, company, email address, phone number, preferred availability, and brief description of requirements submitted when booking a call.</li>
-              <li><strong className="text-gray-800">Direct communications:</strong> Name and email address when you contact us by email or via WhatsApp.</li>
-              <li><strong className="text-gray-800">Analytics:</strong> We may collect anonymised usage data (pages visited, session duration, browser type) via privacy-respecting analytics tools. This data is not linked to your identity.</li>
-            </ul>
-            <p className="mt-3">We do not collect payment card data directly. Any payment processing is handled by third-party providers under their own privacy policies.</p>
-          </section>
+      <H2>Why we use it</H2>
+      <p>
+        We use your messages only to read them and reply to you. Our lawful basis is legitimate
+        interests (UK GDPR Article 6(1)(f)): answering people who contact us. Technical data is used
+        only to run and secure the website, on the same basis. We do not sell your data or use it
+        for marketing.
+      </p>
 
-          <section>
-            <h2 className="text-base font-semibold text-gray-900 mb-3">3. Lawful Basis for Processing</h2>
-            <p>We process your personal data on the following lawful bases under UK GDPR Article 6:</p>
-            <ul className="mt-3 space-y-2 list-disc list-inside marker:text-emerald-500">
-              <li><strong className="text-gray-800">Legitimate interests (Article 6(1)(f)):</strong> Responding to enquiries, managing bookings, and conducting business operations where our interests are not overridden by your rights.</li>
-              <li><strong className="text-gray-800">Contract performance (Article 6(1)(b)):</strong> Processing data necessary to enter into or perform a contract with you for our services.</li>
-              <li><strong className="text-gray-800">Compliance with legal obligations (Article 6(1)(c)):</strong> Where we are required to process data to comply with applicable law.</li>
-            </ul>
-          </section>
+      <H2>Who else handles it</H2>
+      <ul className="list-disc space-y-3 pl-6">
+        <li>Our email provider stores the emails you send us.</li>
+        <li>
+          If you use WhatsApp, Meta handles your messages under WhatsApp&rsquo;s own terms and
+          privacy policy.
+        </li>
+        <li>
+          Vercel hosts this website and may process technical data outside the UK, including in the
+          United States, under its own data protection terms.
+        </li>
+      </ul>
 
-          <section>
-            <h2 className="text-base font-semibold text-gray-900 mb-3">4. How We Use Your Data</h2>
-            <p>Your personal data is used to:</p>
-            <ul className="mt-3 space-y-2 list-disc list-inside marker:text-emerald-500">
-              <li>Respond to your enquiry or booking request</li>
-              <li>Schedule and hold calls you book with us</li>
-              <li>Provide the services you have engaged us for</li>
-              <li>Send relevant follow-up communications directly related to your enquiry</li>
-              <li>Comply with legal and regulatory obligations</li>
-            </ul>
-            <p className="mt-3">We do <strong>not</strong> sell, rent, or share your personal data with third parties for marketing purposes.</p>
-          </section>
+      <H2>How long we keep it</H2>
+      <p>
+        We keep messages for up to 2 years after our last contact with you, then delete them, unless
+        we need to keep them longer to meet a legal obligation. You can ask us to delete them sooner.
+        Technical data is kept by Vercel for the limited period its service sets.
+      </p>
 
-          <section>
-            <h2 className="text-base font-semibold text-gray-900 mb-3">5. Data Sharing</h2>
-            <p>We may share your data with:</p>
-            <ul className="mt-3 space-y-2 list-disc list-inside marker:text-emerald-500">
-              <li><strong className="text-gray-800">Email service providers</strong> (such as Resend) to send transactional emails. These providers act as data processors under our instructions.</li>
-              <li><strong className="text-gray-800">Cloud service providers</strong> (such as Vercel) who host this website and may process data in the course of service delivery.</li>
-              <li><strong className="text-gray-800">Professional advisers</strong> where required for legal or compliance purposes.</li>
-            </ul>
-            <p className="mt-3">All third-party processors are contractually bound to handle your data in compliance with UK GDPR.</p>
-          </section>
+      <H2>Your rights</H2>
+      <p>Under UK data protection law you have the right to:</p>
+      <ul className="mt-4 list-disc space-y-2 pl-6">
+        <li>ask for a copy of the personal data we hold about you;</li>
+        <li>ask us to correct it if it is wrong;</li>
+        <li>ask us to delete it;</li>
+        <li>ask us to restrict how we use it;</li>
+        <li>object to how we use it.</li>
+      </ul>
+      <p className="mt-4">
+        To use any of these rights, email {mail}. We will reply within one month.
+      </p>
 
-          <section>
-            <h2 className="text-base font-semibold text-gray-900 mb-3">6. Retention Periods</h2>
-            <p>We retain personal data for the following periods:</p>
-            <ul className="mt-3 space-y-2 list-disc list-inside marker:text-emerald-500">
-              <li><strong className="text-gray-800">Enquiry and contact data:</strong> 2 years from the date of last contact, unless a commercial relationship is established.</li>
-              <li><strong className="text-gray-800">Client data:</strong> 6 years from the end of the engagement, in line with UK statutory limitation periods.</li>
-              <li><strong className="text-gray-800">Analytics data:</strong> Anonymised; no personal data is retained beyond the session.</li>
-            </ul>
-            <p className="mt-3">You may request deletion of your data at any time (see Section 7 below).</p>
-          </section>
+      <H2>Complaints</H2>
+      <p>
+        If you are unhappy with how we have handled your data, please tell us first at {mail}. You
+        also have the right to complain to the Information Commissioner&rsquo;s Office (ICO), the
+        UK&rsquo;s data protection regulator:{" "}
+        <a href="https://ico.org.uk/make-a-complaint/" className={link}>ico.org.uk/make-a-complaint</a>{" "}
+        or 0303 123 1113.
+      </p>
 
-          <section>
-            <h2 className="text-base font-semibold text-gray-900 mb-3">7. Your Rights Under UK GDPR</h2>
-            <p>Under the UK General Data Protection Regulation and the Data Protection Act 2018, you have the following rights:</p>
-            <ul className="mt-3 space-y-2 list-disc list-inside marker:text-emerald-500">
-              <li><strong className="text-gray-800">Right of access:</strong> Request a copy of the personal data we hold about you.</li>
-              <li><strong className="text-gray-800">Right to rectification:</strong> Request correction of inaccurate or incomplete data.</li>
-              <li><strong className="text-gray-800">Right to erasure:</strong> Request deletion of your personal data where we have no legitimate reason to continue processing it.</li>
-              <li><strong className="text-gray-800">Right to restrict processing:</strong> Request that we limit how we use your data in certain circumstances.</li>
-              <li><strong className="text-gray-800">Right to data portability:</strong> Receive your data in a structured, machine-readable format.</li>
-              <li><strong className="text-gray-800">Right to object:</strong> Object to processing based on legitimate interests, including direct marketing.</li>
-              <li><strong className="text-gray-800">Rights related to automated decision-making:</strong> We do not make automated decisions that produce legal or significant effects about you.</li>
-            </ul>
-            <p className="mt-3">
-              To exercise any of these rights, email{" "}
-              <a href="mailto:rk@supracloud.co.uk" className="text-emerald-600 hover:underline">rk@supracloud.co.uk</a>{" "}
-              with &ldquo;Data Rights Request&rdquo; in the subject line. We will respond within 30 days as required by law.
-            </p>
-          </section>
-
-          <section>
-            <h2 className="text-base font-semibold text-gray-900 mb-3">8. Cookies and Tracking</h2>
-            <p>
-              This website uses only essential cookies required for core functionality (such as session management and security). We do not use advertising cookies, third-party tracking pixels, or cross-site tracking technologies without your explicit consent.
-            </p>
-            <p className="mt-3">
-              Our cookie banner allows you to accept or decline non-essential cookies. Essential cookies cannot be disabled as they are required for the website to function.
-            </p>
-          </section>
-
-          <section>
-            <h2 className="text-base font-semibold text-gray-900 mb-3">9. International Transfers</h2>
-            <p>
-              Where your data is processed by third-party service providers outside the UK or EEA, we ensure appropriate safeguards are in place in accordance with UK GDPR transfer requirements (such as UK adequacy decisions or Standard Contractual Clauses).
-            </p>
-          </section>
-
-          <section>
-            <h2 className="text-base font-semibold text-gray-900 mb-3">10. Data Security</h2>
-            <p>
-              We implement appropriate technical and organisational measures to protect your personal data against unauthorised access, loss, destruction, or disclosure. These include encryption in transit (HTTPS), access controls, and secure third-party processors.
-            </p>
-          </section>
-
-          <section>
-            <h2 className="text-base font-semibold text-gray-900 mb-3">11. Changes to This Policy</h2>
-            <p>
-              We may update this Privacy Policy from time to time. The &ldquo;Last updated&rdquo; date at the top of this page will reflect any changes. Material changes will be communicated to active clients by email.
-            </p>
-          </section>
-
-          <section>
-            <h2 className="text-base font-semibold text-gray-900 mb-3">12. Complaints</h2>
-            <p>
-              If you are unhappy with how we handle your data, you have the right to lodge a complaint with the Information Commissioner&rsquo;s Office (ICO), the UK&rsquo;s supervisory authority for data protection:
-            </p>
-            <p className="mt-3">
-              <strong className="text-gray-800">ICO website:</strong> <span className="text-emerald-600">ico.org.uk</span><br />
-              <strong className="text-gray-800">ICO helpline:</strong> 0303 123 1113
-            </p>
-            <p className="mt-3">We would appreciate the opportunity to address your concerns before you contact the ICO — please reach out to us at{" "}
-              <a href="mailto:rk@supracloud.co.uk" className="text-emerald-600 hover:underline">rk@supracloud.co.uk</a> first.
-            </p>
-          </section>
-
-          <section>
-            <h2 className="text-base font-semibold text-gray-900 mb-3">13. Contact</h2>
-            <p>
-              For any privacy-related queries, to exercise your rights, or to raise a concern:
-            </p>
-            <p className="mt-3">
-              <strong className="text-gray-800">SupraCloud Limited</strong><br />
-              Registered in England and Wales, company number 17614068<br />
-              <a href="mailto:rk@supracloud.co.uk" className="text-emerald-600 hover:underline">rk@supracloud.co.uk</a>
-            </p>
-          </section>
-        </div>
-
-        <div className="mt-8 text-center">
-          <Link href="/terms" className="text-sm text-emerald-600 hover:underline">
-            View Terms of Service →
-          </Link>
-        </div>
-      </div>
-    </div>
+      <H2>Contact us</H2>
+      <address className="not-italic">
+        {COMPANY.legalName}
+        <br />
+        {ADDRESS_LINE}
+        <br />
+        {mail}
+      </address>
+    </article>
   );
 }
