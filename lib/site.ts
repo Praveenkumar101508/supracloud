@@ -104,7 +104,7 @@ export const FOUNDERS: Founder[] = [
     name: "Praveen Kumar Kamineti",
     initials: "PKK",
     title: "Co-Founder & CTO",
-    bio: "Leads engineering and architecture for IRA CARE and IRA, and IRA CARE’s hardware partnerships.",
+    bio: "Leads engineering and architecture for IRA CARE and IRA, and IRA CARE’s hardware sourcing.",
     linkedin: "https://www.linkedin.com/in/praveen102415",
   },
   {
