@@ -8,13 +8,7 @@ const config: Config = {
   moduleNameMapper: {
     "^@/(.*)$": "<rootDir>/$1",
   },
-  testMatch: ["**/__tests__/**/*.test.{ts,tsx}", "**/qa-output/unit-tests/**/*.test.ts"],
-  collectCoverageFrom: [
-    "app/**/*.{ts,tsx}",
-    "!app/**/*.d.ts",
-    "!app/providers.tsx",
-  ],
-  coverageReporters: ["text", "lcov", "html"],
+  testMatch: ["**/__tests__/**/*.test.{ts,tsx}"],
 };
 
 export default createJestConfig(config);

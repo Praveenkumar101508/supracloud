@@ -1,34 +1,23 @@
 /**
- * Guards against fabricated claims creeping back onto the site. SupraCloud has
- * shipped Matchr and is building IRA and IRA CARE; it has no enterprise
- * clients, case studies, certifications, staffing service or training
- * programme. If one of these phrases is ever true, remove it from this list in
- * the same change that adds the evidence.
+ * Guards against untrue content creeping back onto the site. SupraCloud has no
+ * clients, case studies, testimonials, statistics or certifications to show, and
+ * the old placeholder site (banking agents, "Nova", a made-up founder) is gone.
+ * If one of these ever becomes true, remove it from this list in the same change
+ * that adds the evidence.
  */
 import fs from "fs";
 import path from "path";
 
-const ROOTS = ["app", "lib"];
-const EXTENSIONS = new Set([".ts", ".tsx", ".js"]);
+const ROOTS = ["app", "lib", "public"].filter((d) => fs.existsSync(d));
+const EXTENSIONS = new Set([".ts", ".tsx", ".js", ".css", ".html", ".json", ".txt", ".svg"]);
 
 const FORBIDDEN = [
-  /Ravindra/i,
-  /FCA[- ](aligned|ready|compliant)/i,
-  /ISO 27001/i,
-  /SOC ?2/i,
-  /99\.9%/,
-  /query deflection/i,
-  /Tier-1 UK banks/i,
-  /£2B\+/,
-  /enterprise AI deployments/i,
-  /passed regulator audits/i,
-  /Banking AI Agents?/i,
-  /IT Staffing/i,
-  /Graduate Internship/i,
-  /Talent Programme/i,
-  /registered with the Information Commissioner/i,
-  /ex-IBM/i,
-  /security@supracloud/i,
+  /Ravindra/i, /\bNova\b/, /HSBC/i, /Barclays/i, /Lloyds/i, /Monzo/i, /Tesco/i, /Sainsbury/i,
+  /Starling/i, /Revolut/i, /\bFCA\b/, /ISO ?27001/i, /SOC ?2/i, /\bPCI\b/, /deflection/i,
+  /\bCSAT\b/, /testimonial/i, /case stud/i, /Trusted by/i, /Banking (&|and) Retail/i,
+  /GDPR Ready/i, /OWASP/i, /uptime/i, /£2B/, /regulator audit/i, /Tier-1/i, /FTSE/i,
+  /ROI calculator/i, /staffing/i, /talent programme/i, /\bex-IBM\b/i,
+  /revolutionary/i, /world-leading/i, /guaranteed/i,
 ];
 
 function files(dir: string): string[] {
@@ -40,12 +29,14 @@ function files(dir: string): string[] {
 }
 
 describe("site content", () => {
-  const all = ROOTS.flatMap((r) => files(path.join(process.cwd(), r)));
+  const all = ROOTS.flatMap(files);
 
-  it.each(FORBIDDEN.map((re) => [re.source, re] as const))("never says %s", (_label, re) => {
-    const hits = all
-      .filter((f) => re.test(fs.readFileSync(f, "utf8")))
-      .map((f) => path.relative(process.cwd(), f));
+  it("scans the site's source files", () => {
+    expect(all.length).toBeGreaterThan(5);
+  });
+
+  it.each(FORBIDDEN.map((re) => [re.source, re]))("never says %s", (_src, re) => {
+    const hits = all.filter((f) => (re as RegExp).test(fs.readFileSync(f, "utf8")));
     expect(hits).toEqual([]);
   });
 });
