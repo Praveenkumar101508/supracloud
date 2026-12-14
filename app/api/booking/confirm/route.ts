@@ -197,12 +197,12 @@ function clientEmailHtml(d: {
           </p>
           <p style="margin:0 0 6px;font-size:15px;color:#374151;">Talk soon,</p>
           <p style="margin:0 0 4px;font-size:15px;font-weight:700;color:#0A192F;">Praveen Kumar</p>
-          <p style="margin:0 0 32px;font-size:13px;color:#94a3b8;">Founder · SupraCloud &nbsp;|&nbsp; ex-IBM AI/ML Engineer</p>
+          <p style="margin:0 0 32px;font-size:13px;color:#94a3b8;">Technical Lead · SupraCloud</p>
           <hr style="border:none;border-top:1px solid #e2e8f0;margin-bottom:24px;">
         </td></tr>
         <tr><td style="padding:0 40px 32px;">
           <p style="margin:0;font-size:12px;color:#94a3b8;">
-            <strong style="color:#64748b;">SupraCloud Ltd</strong> &nbsp;&middot;&nbsp;
+            <strong style="color:#64748b;">SupraCloud</strong> &nbsp;&middot;&nbsp;
             <a href="mailto:rk@supracloud.co.uk" style="color:#0070FF;text-decoration:none;">rk@supracloud.co.uk</a> &nbsp;&middot;&nbsp;
             <a href="${SITE_URL}" style="color:#0070FF;text-decoration:none;">supracloud.co.uk</a>
           </p>
