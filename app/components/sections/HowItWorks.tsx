@@ -34,7 +34,7 @@ const STEPS = [
     icon: <Rocket size={22} />,
     title: "Build & Deploy",
     subtitle: "Planned for weeks 2–5",
-    desc: "We build, test, and deploy directly into your cloud tenant. Prompt injection hardening, output validation, and compliance logging are part of the build — not a QA phase. We run parallel with your human agents before any cutover.",
+    desc: "We build, test, and deploy directly into your cloud tenant. Prompt injection hardening, output validation, and compliance logging are part of the build — not a QA phase. We plan a parallel run with your human agents before cutover.",
     outputs: ["Production agent", "Hardening report", "Audit dashboard", "Compliance pack"],
     color: "#10B981",
     bgGlow: "rgba(16,185,129,0.04)",

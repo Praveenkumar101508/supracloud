@@ -139,10 +139,10 @@ export default function BankingClient() {
             initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.45 }}
           >
             <GlowButton href="/book" variant="cyan" size="lg" icon={<FileText size={15} />}>
-              Request Technical Whitepaper
+              Request a Technical Briefing
             </GlowButton>
             <GlowButton href="/contact" variant="outline" size="lg" icon={<Shield size={15} />}>
-              Book Security Audit
+              Discuss Security Requirements
             </GlowButton>
           </motion.div>
 
@@ -440,8 +440,8 @@ export default function BankingClient() {
               constraints. You&apos;ll leave with a concrete technical blueprint — no slides, no sales deck.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <GlowButton href="/book"    variant="cyan"    size="lg" icon={<FileText size={15} />}>Request Technical Whitepaper</GlowButton>
-              <GlowButton href="/contact" variant="outline" size="lg" icon={<Shield size={15} />}>Book Security Audit</GlowButton>
+              <GlowButton href="/book"    variant="cyan"    size="lg" icon={<FileText size={15} />}>Request a Technical Briefing</GlowButton>
+              <GlowButton href="/contact" variant="outline" size="lg" icon={<Shield size={15} />}>Discuss Security Requirements</GlowButton>
             </div>
           </motion.div>
         </div>

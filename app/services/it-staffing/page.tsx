@@ -3,7 +3,7 @@ import MarketingLayout from "@/app/components/marketing/MarketingLayout";
 import ClientValueCards from "@/app/components/ClientValueCards";
 
 export const metadata: Metadata = {
-  title: "IT Staffing & Outsourcing | SupraCloud",
+  title: "IT Staffing & Outsourcing",
   description: "Pre-vetted, engineer-screened resources for AI, data, and cloud roles. Target 48-hour integration and engineer-led technical screening.",
   openGraph: {
     title: "IT Staffing & Outsourcing | SupraCloud",

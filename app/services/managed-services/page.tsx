@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Settings, CheckCircle, ArrowRight, Activity, Bell, RefreshCw, BarChart2, Clock, Shield } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Managed AI Agent Services | SupraCloud",
+  title: "Managed AI Agent Services",
   description: "24/7 agent monitoring, SLA management, continuous optimisation and incident response for enterprise AI deployments. We run it, you own it.",
   openGraph: {
     title: "Managed Services | SupraCloud",

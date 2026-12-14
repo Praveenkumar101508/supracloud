@@ -163,10 +163,13 @@ export default function ContactForm() {
                           className="w-full px-4 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-400 bg-white"
                         >
                           <option value="">Select a service…</option>
+                          <option value="IRA CARE">IRA CARE</option>
                           <option value="Banking AI Agents">Banking AI Agents</option>
-                          <option value="Supermarket AI Agents">Supermarket AI Agents</option>
+                          <option value="Retail AI Agents">Retail AI Agents</option>
                           <option value="IT Staffing">IT Staffing</option>
                           <option value="IT Consultation">IT Consultation</option>
+                          <option value="Cloud Architecture">Cloud Architecture</option>
+                          <option value="Managed Services">Managed Services</option>
                           <option value="Talent Programme">Talent Programme</option>
                           <option value="Other">Other</option>
                         </select>
@@ -188,7 +191,6 @@ export default function ContactForm() {
                           <option value="£25k–£100k">£25k–£100k</option>
                           <option value="£100k–£500k">£100k–£500k</option>
                           <option value="£500k+">£500k+</option>
-                          <option value="Prefer not to say">Prefer not to say</option>
                         </select>
                       </div>
                     </div>

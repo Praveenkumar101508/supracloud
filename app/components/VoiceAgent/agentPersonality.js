@@ -67,10 +67,10 @@ export const PAGE_SCRIPTS = {
     `${name ? `${name}, ` : ""}our Graduate Internship is designed for early-career engineers to work on AI delivery projects. Applications are reviewed on a rolling basis.`,
 
   "/careers/internships": (name) =>
-    `${name ? `${name}, ` : ""}you're looking at our Graduate Internship programme. Paid 3 and 6-month tracks in Banking AI, Solutions Engineering, and Platform SRE — hands-on engineering from week one.`,
+    `${name ? `${name}, ` : ""}you're looking at our Graduate Internship programme. Planned tracks in Data, AI/ML, Cloud & Platform and QA engineering. You can register your interest now.`,
 
   "/careers/training": (name) =>
-    `${name ? `${name}, ` : ""}our training programmes are planned as live cohorts of up to eight — Foundations at eight weeks, Production AI at twelve, and closed Enterprise cohorts for in-house teams. Which track interests you?`,
+    `${name ? `${name}, ` : ""}our training programmes are planned as live cohorts of up to eight — Foundation at eight weeks, Application Engine at twelve, the Full Accelerator, and closed Enterprise cohorts for in-house teams. Which track interests you?`,
 
   "/privacy": (name) =>
     `${name ? `${name}, you're ` : "You're "}reading our Privacy Policy. We keep data handling lean and compliant. Any questions?`,
@@ -106,7 +106,7 @@ export const LEAD_QUESTIONS = [
 ];
 
 export const LEAD_CONFIRM = (name, email) =>
-  `Perfect, ${name}. I've sent your details straight through to the team. You'll receive a booking link at ${email} within the next hour. Is there anything else I can help with in the meantime?`;
+  `Perfect, ${name}. I've sent your details straight through to the team. The team will email you at ${email} to arrange a time. Is there anything else I can help with in the meantime?`;
 
 export const LEAD_CONFIRM_NO_EMAIL = (name) =>
   `Perfect, ${name}. I've passed your details to the team and they'll be in touch shortly. Is there anything else I can help with?`;

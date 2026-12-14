@@ -3,7 +3,7 @@ import Link from "next/link";
 import { CheckCircle, ArrowRight, GraduationCap, Code2, Calendar, MapPin } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Graduate Internships | SupraCloud Talent",
+  title: "Graduate Internships",
   description:
     "Paid technical internships for Data, Cloud & AI engineering graduates across the UK. Real project work, mentoring, and a pathway towards enterprise roles.",
 };
@@ -18,7 +18,7 @@ const roles = [
 const whatYouGet = [
   "Paid UK internship — competitive day rate or monthly salary",
   "Real production project ownership from week two",
-  "Weekly 1:1 mentoring with a senior SupraCloud engineer",
+  "Planned: weekly 1:1 mentoring with a SupraCloud engineer",
   "Introductions to potential employers where suitable",
   "Portfolio project with architecture documentation",
   "Reference letter and performance assessment on completion",
@@ -82,7 +82,7 @@ export default function InternshipsPage() {
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10">
             <p className="text-xs font-semibold uppercase tracking-widest text-emerald-600 mb-3">Benefits</p>
-            <h2 className="text-2xl font-bold text-gray-900">What Every Intern Receives</h2>
+            <h2 className="text-2xl font-bold text-gray-900">What We Plan to Offer Interns</h2>
           </div>
           <div className="space-y-3">
             {whatYouGet.map((item) => (

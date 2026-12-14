@@ -46,7 +46,7 @@ const TIERS = [
       "Full RAG + multi-agent orchestration pipeline",
       "Two enterprise-scenario project briefs",
       "Daily async support channel",
-      "Code review from senior SupraCloud engineers",
+      "Code review from SupraCloud engineers",
       "Access to private model fine-tuning sandbox",
       "Placement referral to potential employers where suitable",
       "All Foundation features included",
@@ -81,7 +81,7 @@ const TIERS = [
 const FAQS = [
   {
     q: "Are cohorts in-person or remote?",
-    a: "All cohorts run remotely, with optional in-person workshops for Full Accelerator clients. Sessions are recorded for async catch-up.",
+    a: "Cohorts are planned to run remotely, with optional in-person workshops for Full Accelerator participants. Sessions will be recorded for catch-up.",
   },
   {
     q: "What are the payment terms?",
@@ -97,7 +97,7 @@ const FAQS = [
   },
   {
     q: "Is there a refund policy?",
-    a: "We offer a full refund within 14 days of enrolment if you haven't started. After the first session, refunds are prorated. Full details in our Terms.",
+    a: "We offer a full refund within 14 days of enrolment if you haven't started. After the first session, refunds are prorated. Contact rk@supracloud.co.uk for refund details.",
   },
   {
     q: "Do you offer FCA-relevant training?",
@@ -148,7 +148,6 @@ function FAQItem({ q, a }: { q: string; a: string }) {
 // ── Page ──────────────────────────────────────────────────────────────────────
 
 export default function PricingPage() {
-  const [annual, setAnnual] = useState(false);
 
   return (
     <div className="relative min-h-screen bg-[#050510] text-white overflow-x-hidden">
@@ -176,32 +175,9 @@ export default function PricingPage() {
           </h1>
           <p className="text-white/50 text-lg max-w-xl mx-auto mb-10">
             All programmes are planned to run in live cohorts of up to 8, with enterprise-scenario project briefs
-            and weekly mentorship from senior SupraCloud engineers.
+            and weekly mentorship from SupraCloud engineers.
           </p>
 
-          {/* Annual/Monthly toggle */}
-          <div className="inline-flex items-center gap-3 p-1.5 rounded-full"
-            style={{ background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.08)" }}>
-            <button
-              onClick={() => setAnnual(false)}
-              className={`px-5 py-2 rounded-full text-sm font-semibold transition-all ${
-                !annual ? "bg-[#00F5FF] text-black" : "text-white/50 hover:text-white"
-              }`}
-            >
-              Monthly
-            </button>
-            <button
-              onClick={() => setAnnual(true)}
-              className={`px-5 py-2 rounded-full text-sm font-semibold transition-all flex items-center gap-2 ${
-                annual ? "bg-[#8B5CF6] text-white" : "text-white/50 hover:text-white"
-              }`}
-            >
-              Annual
-              <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-green-500/20 text-green-400">
-                Save 20%
-              </span>
-            </button>
-          </div>
         </motion.div>
       </section>
 
@@ -210,7 +186,7 @@ export default function PricingPage() {
         <div className="max-w-6xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
             {TIERS.map((tier, i) => {
-              const price = annual ? tier.annualGBP : tier.monthlyGBP;
+              const price = tier.monthlyGBP;
               const isPopular = tier.badge === "Recommended";
               return (
                 <motion.div
@@ -246,7 +222,7 @@ export default function PricingPage() {
                     <div className="mb-6 pb-6" style={{ borderBottom: "1px solid rgba(255,255,255,0.07)" }}>
                       <AnimatePresence mode="wait">
                         <motion.div
-                          key={`${tier.id}-${annual}`}
+                          key={tier.id}
                           initial={{ opacity: 0, y: -8 }}
                           animate={{ opacity: 1, y: 0 }}
                           exit={{ opacity: 0, y: 8 }}
@@ -256,11 +232,6 @@ export default function PricingPage() {
                             £{price.toLocaleString()}
                           </span>
                           <span className="text-white/35 text-sm ml-2">/ programme</span>
-                          {annual && (
-                            <div className="text-green-400 text-xs font-semibold mt-1">
-                              Saving £{(tier.monthlyGBP - tier.annualGBP).toLocaleString()} vs monthly
-                            </div>
-                          )}
                         </motion.div>
                       </AnimatePresence>
                     </div>

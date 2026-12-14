@@ -117,7 +117,7 @@ function clientHtml(d: {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Discovery Call Confirmed — SupraCloud</title>
+  <title>Discovery Call Request Received — SupraCloud</title>
 </head>
 <body style="margin:0;padding:0;background:#f8fafc;font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;">
   <table width="100%" cellpadding="0" cellspacing="0" style="background:#f8fafc;padding:48px 16px;">

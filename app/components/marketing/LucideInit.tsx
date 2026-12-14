@@ -1,28 +1,18 @@
-﻿"use client";
+"use client";
 import { useEffect } from "react";
 
-declare global {
-  interface Window {
-    lucide?: { createIcons: () => void };
-  }
-}
-
 /**
- * Loads the Lucide icon library once on the client and re-creates icons
- * after each page render so any <i data-lucide="..."> nodes are replaced.
+ * Replaces any <i data-lucide="..."> nodes with icons after each render.
+ * The icon library is bundled (no third-party script host), so it works
+ * under the site's Content Security Policy.
  */
 export default function LucideInit() {
   useEffect(() => {
-    const ensure = () =>
-      new Promise<void>((resolve) => {
-        if (window.lucide) return resolve();
-        const s = document.createElement("script");
-        s.src = "https://unpkg.com/lucide@latest";
-        s.async = true;
-        s.onload = () => resolve();
-        document.head.appendChild(s);
-      });
-    ensure().then(() => window.lucide?.createIcons());
+    let cancelled = false;
+    import("lucide").then(({ createIcons, icons }) => {
+      if (!cancelled) createIcons({ icons });
+    });
+    return () => { cancelled = true; };
   });
   return null;
 }

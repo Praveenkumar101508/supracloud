@@ -3,7 +3,7 @@ import MarketingLayout from "@/app/components/marketing/MarketingLayout";
 import InternshipsFAQ from "@/app/components/InternshipsFAQ";
 
 export const metadata: Metadata = {
-  title: "Graduate Internships | SupraCloud",
+  title: "Graduate Internships",
   description: "Paid 3 and 6-month AI engineering internships — Banking AI, Solutions Engineering, and Platform SRE tracks. Hands-on production AI work with senior mentoring.",
   openGraph: {
     title: "Graduate Internships | SupraCloud",

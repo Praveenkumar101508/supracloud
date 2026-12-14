@@ -42,7 +42,7 @@ const disciplines = [
 
 const process = [
   { num: "01", title: "Submit a Brief", desc: "Tell us the role, seniority, duration, and technical requirements. We aim to respond within 4 business hours." },
-  { num: "02", title: "Technical Screening", desc: "Our engineers assess candidates against your stack — not just keywords. Only technically validated profiles proceed." },
+  { num: "02", title: "Technical Screening", desc: "Candidates are assessed by engineers against your stack — not just keywords. Only technically validated profiles proceed." },
   { num: "03", title: "Shortlist Delivery", desc: "You receive 2–4 pre-vetted candidates with technical assessment summaries. No CV spam." },
   { num: "04", title: "Placement & Onboarding", desc: "We manage contracts, IR35 assessments, and onboarding. Ongoing support throughout the engagement." },
 ];
@@ -70,7 +70,7 @@ export default function StaffingPage() {
             <span className="gradient-text">Outsourcing</span>
           </h1>
           <p className="text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed mb-10">
-            Vetted engineers for contract, permanent, and project-based roles across Data, Cloud, and AI. Engineer-assessed — not keyword-matched. UK-focused with full IR35 compliance.
+            Vetted engineers for contract, permanent, and project-based roles across Data, Cloud, and AI. Engineer-assessed — not keyword-matched. UK-focused, with IR35-compliant contracts offered.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -97,7 +97,7 @@ export default function StaffingPage() {
               { value: "< 4hrs", label: "Target brief response time" },
               { value: "2–4", label: "Shortlisted candidates per brief" },
               { value: "5 days", label: "Target shortlist turnaround" },
-              { value: "IR35", label: "Compliant contracts provided" },
+              { value: "IR35", label: "Compliant contracts offered" },
             ].map((s) => (
               <div key={s.label}>
                 <p className="text-2xl font-extrabold text-emerald-600">{s.value}</p>

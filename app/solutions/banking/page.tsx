@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import BankingClient from "./BankingClient";
 
 export const metadata: Metadata = {
-  title: "Banking AI Agents | SupraCloud",
+  title: "Banking AI Agents",
   description:
     "AI agents for financial services, designed with UK GDPR and FCA expectations in mind. Autonomous L1/L2 support, fraud detection, and KYC/AML automation, engineered for sub-200ms latency targets.",
   openGraph: {

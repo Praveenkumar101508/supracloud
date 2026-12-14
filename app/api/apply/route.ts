@@ -80,7 +80,7 @@ export async function POST(req: NextRequest) {
 
   try {
     const { error } = await resend.emails.send({
-      from:    "SupraCloud <applications@supracloud.co.uk>",
+      from:    `SupraCloud <${process.env.RESEND_FROM_EMAIL || "onboarding@resend.dev"}>`,
       to:      ["rk@supracloud.co.uk"],
       replyTo: email,
       subject: `New Application: ${esc(name)} — ${esc(targetRole)}`,

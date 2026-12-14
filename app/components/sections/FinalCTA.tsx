@@ -65,7 +65,7 @@ export function FinalCTA() {
               animate={{ scale: [1, 1.5, 1], opacity: [1, 0.4, 1] }}
               transition={{ duration: 2, repeat: Infinity }}
             />
-            Solutions Team Available
+            Engineer-led discovery
           </div>
         </motion.div>
 

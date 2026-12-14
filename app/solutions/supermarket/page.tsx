@@ -2,7 +2,7 @@
 import MarketingLayout from "@/app/components/marketing/MarketingLayout";
 
 export const metadata: Metadata = {
-  title: "Supermarket AI Agents | SupraCloud",
+  title: "Supermarket AI Agents",
   description: "Autonomous AI agents for supermarket operations — inventory intelligence, L1/L2 customer support, and supply chain automation, designed for large-scale UK retail.",
   openGraph: {
     title: "Supermarket AI Agents | SupraCloud",

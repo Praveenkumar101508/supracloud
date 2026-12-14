@@ -3,7 +3,7 @@ import { Lock, BarChart2, FileText, DollarSign } from "lucide-react";
 import PortalLoginForm from "@/app/components/PortalLoginForm";
 
 export const metadata: Metadata = {
-  title: "Client Portal | SupraCloud",
+  title: "Client Portal",
   description: "SupraCloud Client Portal (coming soon) — planned SLA dashboards, deployment logs, QA reports, and cost-per-query analytics.",
   openGraph: {
     title: "Client Portal | SupraCloud",

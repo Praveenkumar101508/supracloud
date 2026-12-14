@@ -73,7 +73,7 @@ const TIERS = [
       { label: "Continuous fine-tuning pipeline",            included: true  },
       { label: "Embedded success engineer (dedicated)",      included: true  },
     ],
-    cta:          "Talk to Sales about Platform",
+    cta:          "Talk to Us about Platform",
     ctaVariant:   "outline" as const,
     secondaryCta: "Schedule a Discovery Call",
   },

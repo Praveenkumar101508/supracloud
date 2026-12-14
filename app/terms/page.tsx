@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Terms of Service | SupraCloud",
+  title: "Terms of Service",
   description:
     "SupraCloud Terms of Service — governing law England and Wales. Enterprise AI agent development, IT staffing, consultation, and talent services.",
   openGraph: {

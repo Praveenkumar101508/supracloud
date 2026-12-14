@@ -3,7 +3,7 @@ import Link from "next/link";
 import { CheckCircle, ArrowRight, BookOpen, Code2, Cloud, Bot } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Industry Training Programs | SupraCloud Talent",
+  title: "Industry Training Programs",
   description:
     "Structured Data, Cloud & AI training programmes designed to build industry-ready engineers. Engineer-delivered, production-focused, and aligned to enterprise hiring standards.",
 };
@@ -34,7 +34,7 @@ const tracks = [
 
 const outcomes = [
   "Production-quality portfolio project with architecture documentation",
-  "ATS-optimised CV written by engineers, not template tools",
+  "Planned: CV review by engineers, not template tools",
   "Technical mock interview preparation with structured feedback",
   "LinkedIn profile optimised for UK engineering recruiter searches",
   "Placement support and introductions to potential employers where suitable",
@@ -101,7 +101,7 @@ export default function ProgramsPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <p className="text-xs font-semibold uppercase tracking-widest text-emerald-600 mb-3">Programme Outcomes</p>
-            <h2 className="text-3xl font-bold text-gray-900">What Every Participant Receives</h2>
+            <h2 className="text-3xl font-bold text-gray-900">What Participants Will Receive</h2>
           </div>
           <div className="space-y-4">
             {outcomes.map((outcome) => (

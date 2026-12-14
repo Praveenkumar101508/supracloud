@@ -28,6 +28,13 @@ const TOPICS = [
   "General Enquiry",
 ];
 
+// England and Wales bank holidays (plus Christmas Eve), when calls are not offered.
+const CLOSED_DAYS = new Set([
+  "2026-12-24", "2026-12-25", "2026-12-28",
+  "2027-01-01", "2027-03-26", "2027-03-29", "2027-05-03", "2027-05-31",
+  "2027-08-30", "2027-12-24", "2027-12-27", "2027-12-28",
+]);
+
 function generateDateOptions(): DateOption[] {
   const options: DateOption[] = [];
   const now = new Date();
@@ -41,6 +48,7 @@ function generateDateOptions(): DateOption[] {
     const yyyy = d.getFullYear();
     const mm = String(d.getMonth() + 1).padStart(2, "0");
     const dd = String(d.getDate()).padStart(2, "0");
+    if (CLOSED_DAYS.has(`${yyyy}-${mm}-${dd}`)) continue;
     options.push({
       value: `${yyyy}-${mm}-${dd}`,
       dayName: DAY_NAMES[day],

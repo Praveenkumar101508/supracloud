@@ -3,7 +3,7 @@ import Link from "next/link";
 import { CheckCircle, ArrowRight, Handshake, GraduationCap, Building2, Calendar } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Placement Year Partnerships | SupraCloud",
+  title: "Placement Year Partnerships",
   description:
     "University placement year partnerships designed to connect students with enterprise AI and data engineering hosts. Structured programmes with mentoring, real project delivery, and graduate conversion pathways.",
   openGraph: {
@@ -111,7 +111,7 @@ export default function PartnershipsPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="flex items-center justify-center gap-3 mb-8">
             <Calendar size={20} className="text-emerald-500" />
-            <h2 className="text-2xl font-bold text-gray-900">Typical Partnership Timeline</h2>
+            <h2 className="text-2xl font-bold text-gray-900">Planned Partnership Timeline</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-4 gap-4">
             {["Autumn — Host onboarding & candidate screening", "Jan — Placement matching & interviews", "June — Students begin placements", "Ongoing — SupraCloud mentoring & check-ins"].map((item, i) => (

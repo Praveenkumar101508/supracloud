@@ -68,7 +68,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             {/* Terminal block */}
             <div className="rounded-xl bg-slate-900 p-8 font-mono text-xs text-emerald-400 leading-relaxed shadow-lg">
-              <p className="text-slate-500 mb-2"># supracloud-agent-runtime v3.2.1</p>
+              <p className="text-slate-500 mb-2"># illustrative sketch, not a released product</p>
               <p>agent = BankingAgent(</p>
               <p className="pl-4">model=&quot;claude-sonnet-4-6&quot;,</p>
               <p className="pl-4">orchestrator=&quot;langgraph&quot;,</p>

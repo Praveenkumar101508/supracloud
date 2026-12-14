@@ -25,7 +25,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: "Can you integrate with our existing core banking systems or ERP?",
-    a: "Yes — API-first integration is central to our architecture. We do not require a rip-and-replace of any existing systems. Common integrations include core banking APIs, Salesforce, ServiceNow, SharePoint, document management systems, and proprietary internal tools via REST or GraphQL. We produce integration specifications during the architecture phase.",
+    a: "Yes — API-first integration is central to our architecture. We do not require a rip-and-replace of any existing systems. We can integrate with core banking APIs, Salesforce, ServiceNow, SharePoint, document management systems, and proprietary internal tools via REST or GraphQL. We produce integration specifications during the architecture phase.",
   },
   {
     q: "Do the agents improve over time without manual intervention?",

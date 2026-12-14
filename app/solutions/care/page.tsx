@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import CareClient from "./CareClient";
 
 export const metadata: Metadata = {
-  title: "IRA CARE: Private AI for Older People | SupraCloud",
+  title: "IRA CARE: Private AI for Older People",
   description:
     "IRA CARE is a proactive AI companion watch for older people living alone or in care homes. A working prototype, tested in the lab. Not a medical device.",
   openGraph: {

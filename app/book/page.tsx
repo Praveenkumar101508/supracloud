@@ -1,7 +1,7 @@
 import BookingEngine from "@/app/components/BookingEngine";
 
 export const metadata = {
-  title: "Book a Discovery Call | SupraCloud",
+  title: "Book a Discovery Call",
   description:
     "Schedule a 30-minute strategy session with our solutions engineers. We'll map your workflows and scope a production AI agent deployment.",
   openGraph: {
@@ -32,7 +32,7 @@ export default function Page() {
           </h1>
           <p className="text-white/50 text-lg leading-relaxed max-w-lg mx-auto">
             Select a time that works for you. We&apos;ll scope your automation target and show you
-            exactly what SupraCloud can deploy in 6–10 weeks.
+            what we aim to deliver in 6–10 weeks.
           </p>
         </div>
       </section>

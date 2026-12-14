@@ -67,7 +67,6 @@ export const metadata: Metadata = {
     title:       "SupraCloud | Enterprise AI Agents for Banking & Retail",
     description: "AI agents for UK banking and retail, designed to run in your own cloud tenant. Engineer-led and UK-based.",
     images:      [`/api/og?title=${encodeURIComponent("Enterprise AI Agents for Banking & Retail")}&subtitle=${encodeURIComponent("Engineer-led. UK-based. Designed with UK GDPR and FCA expectations in mind.")}`],
-    creator:     "@supracloud",
   },
   robots: {
     index: true, follow: true,
@@ -126,7 +125,7 @@ const jsonLd = {
         { "@type": "Question", name: "How does SupraCloud ensure my customer data never leaves our environment?", acceptedAnswer: { "@type": "Answer", text: "Every SupraCloud agent is designed to run inside your own AWS or Azure tenant, using your cloud credentials, your KMS keys and your network policies, so we do not need access to your data after deployment." } },
         { "@type": "Question", name: "How do you approach FCA expectations?", acceptedAnswer: { "@type": "Answer", text: "Our agents are designed with FCA expectations in mind from the architecture stage: every decision is logged with timestamp, rationale, confidence score, and the data sources used. They are designed to produce explainability outputs to support SMCR accountability and Consumer Duty obligations." } },
         { "@type": "Question", name: "How long does a typical deployment take?", acceptedAnswer: { "@type": "Answer", text: "Our target for a contained single-agent deployment is 4–6 weeks from discovery call to go-live. We expect multi-agent platforms to take 3–6 months." } },
-        { "@type": "Question", name: "Can you integrate with our existing core banking systems or ERP?", acceptedAnswer: { "@type": "Answer", text: "Yes — API-first integration is central to our architecture. We do not require a rip-and-replace of any existing systems. Common integrations include core banking APIs, Salesforce, ServiceNow, and proprietary internal tools via REST or GraphQL." } },
+        { "@type": "Question", name: "Can you integrate with our existing core banking systems or ERP?", acceptedAnswer: { "@type": "Answer", text: "Yes — API-first integration is central to our architecture. We do not require a rip-and-replace of any existing systems. We can integrate with core banking APIs, Salesforce, ServiceNow, and proprietary internal tools via REST or GraphQL." } },
         { "@type": "Question", name: "Do the agents improve over time without manual intervention?", acceptedAnswer: { "@type": "Answer", text: "Agents are designed with structured feedback loops: interaction outcomes, satisfaction scores, escalation patterns and resolution rates feed a review and fine-tuning process." } },
         { "@type": "Question", name: "What cloud providers do you support?", acceptedAnswer: { "@type": "Answer", text: "Primarily AWS and Microsoft Azure. We support Azure OpenAI Service, AWS Bedrock, and on-premises model endpoints for highest-sensitivity workloads." } },
       ],

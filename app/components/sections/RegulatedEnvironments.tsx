@@ -516,7 +516,7 @@ export function RegulatedEnvironments() {
             Book a Compliance-First Discovery Call
           </GlowButton>
           <GlowButton variant="outline" size="md" href="/contact">
-            Request Security Documentation
+            Ask About Our Security Approach
           </GlowButton>
         </motion.div>
       </div>

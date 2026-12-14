@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Cloud, Shield, Zap, CheckCircle, ArrowRight, Server, Lock, TrendingUp } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Cloud Architecture for Enterprise AI | SupraCloud",
+  title: "Cloud Architecture for Enterprise AI",
   description: "AI-ready cloud infrastructure design and migration on AWS and Azure. Multi-tenant, compliant, built to run enterprise AI agents at scale.",
   openGraph: {
     title: "Cloud Architecture | SupraCloud",

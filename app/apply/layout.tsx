@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Apply | SupraCloud",
+  title: "Apply",
   description: "Apply for SupraCloud's talent programme — structured training and placement support for engineers moving into Data, Cloud, and AI roles in the UK.",
   openGraph: {
     title: "Apply | SupraCloud",

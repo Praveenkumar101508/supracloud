@@ -2,7 +2,7 @@
 import MarketingLayout from "@/app/components/marketing/MarketingLayout";
 
 export const metadata: Metadata = {
-  title: "Industry Training Programs | SupraCloud",
+  title: "Industry Training Programs",
   description: "Live cohort-based AI engineering training — Foundations (8 wk), Production AI (12 wk), Enterprise Cohort. Max 8 per cohort. Taught by practising engineers.",
   openGraph: {
     title: "Industry Training Programs | SupraCloud",
