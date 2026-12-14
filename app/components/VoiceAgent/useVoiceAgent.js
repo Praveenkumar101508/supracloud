@@ -6,7 +6,6 @@ import {
   ASK_NAME_SCRIPT, ASK_NAME_SCRIPT_VISUAL, GREET_BY_NAME, GREET_RETURNING,
   LEAD_CAPTURE_INTRO, LEAD_QUESTIONS, LEAD_CONFIRM, LEAD_CONFIRM_NO_EMAIL,
   PROACTIVE_CTA, INACTIVITY_REMINDER, DEMO_INTENT_TAGS,
-  PRICING_DATA, calculateRoiResult,
 } from "./agentPersonality";
 
 const SESSION_ID_KEY = "nova_session_id";
@@ -136,7 +135,7 @@ async function fetchAIResponse(question, pathname, name, history = []) {
     if (data.tool_call) {
       return { answer: data.answer, tool_call: data.tool_call };
     }
-    return { answer: data.answer || "I'm not sure about that — please book a discovery call and one of our engineers will answer directly." };
+    return { answer: data.answer || "I'm not sure about that — please use the Contact page and the team will answer directly." };
   } catch {
     return { answer: "I'm having a little trouble right now. Please try again or use the Contact page to reach us." };
   }
@@ -208,18 +207,6 @@ async function speakText(text, abortRef) {
 // ── Tool execution (client-side) ───────────────────────────────────────────────
 
 function executeTool(toolName, toolInput) {
-  if (toolName === "calculate_roi") {
-    const result = calculateRoiResult(toolInput);
-    return `Based on your volume, here's a quick estimate: ${result.estimated_annual_saving} annual saving at ${result.deflection_rate} deflection rate, with a ${result.payback_months}-month payback. Want me to walk through how we'd implement this?`;
-  }
-  if (toolName === "get_pricing") {
-    const tier = toolInput.tier;
-    if (tier && PRICING_DATA[tier]) {
-      const p = PRICING_DATA[tier];
-      return `The ${p.name} tier is ${p.price} — ${p.description}. Would you like to know what's included, or shall I book a call to discuss your specific needs?`;
-    }
-    return `Our programmes range from £2,500 for Foundation through to £25,000 for the Full Accelerator, with custom Enterprise pricing. Which tier sounds most relevant for your team?`;
-  }
   if (toolName === "qualify_lead") {
     return "TRIGGER_LEAD_CAPTURE";
   }

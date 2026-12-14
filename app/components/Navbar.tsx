@@ -5,10 +5,8 @@ import { useState, useRef, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   Menu, X, ChevronDown,
-  Building2, ShoppingCart,
-  Cloud, Users, Settings,
-  GraduationCap, BookOpen, Handshake,
-  ArrowRight, Zap,
+  Briefcase, Lock, HeartPulse,
+  ArrowRight,
 } from "lucide-react";
 
 function NovaOrb({ size = 20 }: { size?: number }) {
@@ -37,21 +35,10 @@ function NovaOrb({ size = 20 }: { size?: number }) {
 
 type NavItem = { label: string; href: string; desc: string; icon: React.ReactNode; badge?: string };
 
-const solutions: NavItem[] = [
-  { label: "Banking AI Agents", href: "/solutions/banking", desc: "Fraud triage, L1/L2 support & back-office automation", icon: <Building2 size={16} />, badge: "SOC2 Ready" },
-  { label: "Retail AI Agents",  href: "/solutions/retail",  desc: "Inventory, concierge & omnichannel support agents",   icon: <ShoppingCart size={16} />, badge: "24/7" },
-];
-
-const services: NavItem[] = [
-  { label: "Cloud Architecture", href: "/services/cloud-architecture", desc: "AI-ready infrastructure design & migration on AWS/Azure", icon: <Cloud size={16} /> },
-  { label: "IT Staffing",        href: "/services/staffing",           desc: "Engineer-screened AI, data & DevOps talent",            icon: <Users size={16} /> },
-  { label: "Managed Services",   href: "/services/managed-services",   desc: "24/7 agent monitoring, SLA management & optimisation",  icon: <Settings size={16} /> },
-];
-
-const academy: NavItem[] = [
-  { label: "Graduate Internships",   href: "/talent/internships",  desc: "6-month AI engineering tracks — ship to production",     icon: <GraduationCap size={16} /> },
-  { label: "Training Programmes",    href: "/talent/programs",     desc: "Cohort-based LangGraph & RAG engineering pathways",      icon: <BookOpen size={16} /> },
-  { label: "Placement Partnerships", href: "/talent/partnerships", desc: "University placement years with enterprise AI hosts",    icon: <Handshake size={16} /> },
+const products: NavItem[] = [
+  { label: "Matchr",   href: "/matchr",   desc: "AI career assistant: live at matchr.info",              icon: <Briefcase size={16} />, badge: "Live" },
+  { label: "IRA",      href: "/ira",      desc: "A private AI assistant that runs on your own machine",   icon: <Lock size={16} />,      badge: "In development" },
+  { label: "IRA CARE", href: "/ira-care", desc: "A companion watch for older people who live alone",      icon: <HeartPulse size={16} />, badge: "In development" },
 ];
 
 const dropVariants = {
@@ -118,10 +105,6 @@ function MegaDropdown({ label, items }: { label: string; items: NavItem[] }) {
                   </Link>
                 </motion.div>
               ))}
-            </div>
-            <div className="px-4 py-2.5 flex items-center gap-1.5 text-[11px] font-medium"
-              style={{ borderTop: "1px solid rgba(0,245,255,0.06)", color: "#4B5563" }}>
-              <Zap size={10} style={{ color: "#00F5FF" }} /> Engineer-led · UK-Based · Production-Grade
             </div>
           </motion.div>
         )}
@@ -194,27 +177,21 @@ export default function Navbar() {
 
         {/* Desktop nav */}
         <div className="hidden md:flex items-center gap-7">
-          <MegaDropdown label="Solutions" items={solutions} />
-          <MegaDropdown label="Services"  items={services}  />
-          <MegaDropdown label="Academy"   items={academy}   />
-          <Link href="/pricing" className="text-sm font-medium text-gray-400 hover:text-[#00F5FF] transition-colors">Pricing</Link>
+          <MegaDropdown label="Products" items={products} />
           <Link href="/about"   className="text-sm font-medium text-gray-400 hover:text-white transition-colors">About</Link>
+          <Link href="/security" className="text-sm font-medium text-gray-400 hover:text-white transition-colors">Security</Link>
           <Link href="/contact" className="text-sm font-medium text-gray-400 hover:text-white transition-colors">Contact</Link>
         </div>
 
         {/* Desktop CTAs */}
         <div className="hidden md:flex items-center gap-3">
-          <Link href="/portal" className="text-sm font-semibold px-4 py-2 rounded-lg text-gray-500 hover:text-white transition-colors">
-            Client Portal
-          </Link>
-          <Link href="/book"
+          <Link href="/contact"
             className="flex items-center gap-2 text-sm font-bold px-5 py-2.5 rounded-lg text-black transition-all duration-200"
             style={{ background: "#00F5FF", boxShadow: "0 0 20px rgba(0,245,255,0.4)" }}
             onMouseOver={e => { const el = e.currentTarget as HTMLElement; el.style.boxShadow = "0 0 32px rgba(0,245,255,0.7)"; }}
             onMouseOut={e  => { const el = e.currentTarget as HTMLElement; el.style.boxShadow = "0 0 20px rgba(0,245,255,0.4)"; }}
           >
-            <span className="w-1.5 h-1.5 rounded-full bg-black/40 animate-pulse" />
-            Book a Call
+            Get in touch <ArrowRight size={14} />
           </Link>
         </div>
 
@@ -238,19 +215,15 @@ export default function Navbar() {
             className="md:hidden overflow-hidden"
             style={{ borderTop: "1px solid rgba(0,245,255,0.06)", background: "rgba(5,5,16,0.98)" }}>
             <div className="px-4 pb-6 pt-3 flex flex-col divide-y" style={{ borderColor: "rgba(255,255,255,0.04)" }}>
-              <MobileSection label="Solutions" items={solutions} onClose={close} />
-              <MobileSection label="Services"  items={services}  onClose={close} />
-              <MobileSection label="Academy"   items={academy}   onClose={close} />
+              <MobileSection label="Products" items={products} onClose={close} />
               <div className="py-3 flex flex-col gap-0.5">
-                <Link href="/pricing" onClick={close} className="py-2.5 text-sm font-semibold text-[#00F5FF]/70 hover:text-[#00F5FF] transition-colors">Pricing</Link>
                 <Link href="/about"   onClick={close} className="py-2.5 text-sm font-semibold text-gray-400 hover:text-white transition-colors">About</Link>
+                <Link href="/security" onClick={close} className="py-2.5 text-sm font-semibold text-gray-400 hover:text-white transition-colors">Security</Link>
                 <Link href="/contact" onClick={close} className="py-2.5 text-sm font-semibold text-gray-400 hover:text-white transition-colors">Contact</Link>
               </div>
               <div className="pt-4 flex flex-col gap-3">
-                <Link href="/portal" onClick={close} className="text-center py-2.5 rounded-lg text-sm font-semibold text-gray-400 hover:text-white transition-colors"
-                  style={{ border: "1px solid rgba(255,255,255,0.08)" }}>Client Portal</Link>
-                <Link href="/book" onClick={close} className="text-center py-3 rounded-lg text-sm font-bold text-black"
-                  style={{ background: "#00F5FF", boxShadow: "0 0 20px rgba(0,245,255,0.4)" }}>Book a Discovery Call</Link>
+                <Link href="/contact" onClick={close} className="text-center py-3 rounded-lg text-sm font-bold text-black"
+                  style={{ background: "#00F5FF", boxShadow: "0 0 20px rgba(0,245,255,0.4)" }}>Get in touch</Link>
               </div>
             </div>
           </motion.div>

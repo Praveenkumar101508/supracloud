@@ -3,37 +3,33 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Security",
   description:
-    "SupraCloud's security architecture — tenant isolation, data handling, compliance posture, and responsible disclosure.",
+    "How SupraCloud's products protect people's data: local-first IRA, consent-first IRA CARE, and how to report a vulnerability.",
 };
 
 const SECTIONS = [
   {
-    title: "Zero Data Exfiltration",
-    body: "Every AI agent we deploy runs entirely inside your own AWS or Azure cloud tenant. Your customer data, transaction records, and proprietary information never leave your perimeter — not during inference, not during fine-tuning, not ever. SupraCloud engineers access your environment only via time-limited, audited credentials agreed in advance.",
+    title: "IRA: your data stays on your machine",
+    body: "IRA runs local models by default and keeps its memory in your own database. Web search and outside services are switched off until the owner turns them on, and a master switch stops any request leaving the machine without approval. Actions that matter wait for the owner, and each one is recorded in a ledger. In our own tests IRA refused 100 of 100 security test prompts.",
   },
   {
-    title: "Full Tenant Isolation",
-    body: "Each client deployment is a fully isolated environment. There is no shared compute, no shared model endpoints, and no shared storage between clients. Your agents run on dedicated infrastructure scoped exclusively to your organisation.",
+    title: "IRA CARE: consent first",
+    body: "Nobody is monitored until they have agreed to it. Conversations stay private unless the person chooses to share them. Family members, carers and care organisations each see only what they have been given access to, and every access is written to a tamper-evident log.",
   },
   {
-    title: "FCA / GDPR Compliance Architecture",
-    body: "Our agent architectures are designed from the ground up for regulated UK environments. Every decision made by an AI agent is logged with a full, immutable audit trail. Explainable AI outputs, human escalation paths, and confidence thresholds are built into every deployment — not added afterwards.",
+    title: "IRA CARE: access enforced by the database",
+    body: "Who can see what is enforced by row-level security in PostgreSQL itself, and around 3,200 automated database tests check those rules on every change. Sign-in uses two steps.",
   },
   {
-    title: "ISO 27001-Aligned Infrastructure",
-    body: "Our cloud architecture follows ISO 27001 controls. APIs are hardened to OWASP standards. All data at rest is encrypted with AES-256. All data in transit uses TLS 1.3. Access to production environments is governed by least-privilege IAM policies and reviewed quarterly.",
+    title: "A safety audit carried into the code",
+    body: "We audited IRA CARE against 47 safety and privacy risks and tracked each one into the code. Our latest count is 33 handled, 11 partly handled and none missing; the rest need a real watch or are not a code issue. We publish what is still open.",
   },
   {
-    title: "NDA Before Discovery",
-    body: "We sign a mutual NDA before any technical discussion begins. No technical details, infrastructure information, or data samples are shared until the NDA is in place. This is a hard requirement, not an option.",
+    title: "This website",
+    body: "Messages sent through our contact form are checked and rate-limited before they reach us, and we use them only to reply to you. Our privacy policy explains what we keep and for how long.",
   },
   {
-    title: "Penetration Testing",
-    body: "SupraCloud engagements include a pre-deployment security review. For Platform-tier clients, third-party penetration testing of the deployed agent infrastructure is available as part of the engagement scope.",
-  },
-  {
-    title: "Responsible Disclosure",
-    body: "If you discover a security vulnerability in any SupraCloud system, please report it responsibly to security@supracloud.co.uk. We commit to acknowledging reports within 24 hours and resolving confirmed vulnerabilities within 30 days. We do not pursue legal action against good-faith security researchers.",
+    title: "Reporting a vulnerability",
+    body: "If you find a security problem in this website or in any of our products, please email security@supracloud.co.uk. We will not take legal action against anyone who reports a problem to us in good faith.",
   },
 ];
 
@@ -62,7 +58,7 @@ export default function SecurityPage() {
             Security &amp; Trust
           </div>
           <h1 className="text-4xl md:text-6xl font-black tracking-tight mb-5">
-            Built Secure{" "}
+            Privacy and safety,{" "}
             <span
               style={{
                 background: "linear-gradient(135deg, #00F5FF 0%, #8B5CF6 100%)",
@@ -71,13 +67,13 @@ export default function SecurityPage() {
                 backgroundClip: "text",
               }}
             >
-              from the Ground Up.
+              in the code.
             </span>
           </h1>
           <p className="text-white/45 text-lg max-w-2xl mx-auto leading-relaxed">
-            Security is not a feature we add to our deployments — it is the
-            foundation every engagement is built on. Here is exactly how we
-            protect your data and your organisation.
+            What our products actually do to protect the people who use them.
+            Everything here is built and tested; anything still unproven is
+            listed on each product&apos;s page.
           </p>
         </div>
       </section>

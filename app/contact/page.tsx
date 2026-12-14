@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import ContactForm from "@/app/components/ContactForm";
 
 export const metadata: Metadata = {
-  title: "Contact SupraCloud | Start a Conversation",
-  description: "Get in touch with SupraCloud. We respond within 1 business day. Book a discovery call or submit a brief for AI agents, IT staffing, or consultation.",
+  title: "Contact",
+  description: "Get in touch with SupraCloud about Matchr, IRA, IRA CARE or working with us.",
   openGraph: {
-    title: "Contact SupraCloud | Start a Conversation",
-    description: "Get in touch with SupraCloud — AI agents, IT staffing, consultation. We respond within 1 business day.",
+    title: "Contact",
+    description: "Get in touch with SupraCloud about Matchr, IRA, IRA CARE or working with us.",
     url: "https://supracloud.co.uk/contact",
     siteName: "SupraCloud",
     locale: "en_GB",

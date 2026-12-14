@@ -71,13 +71,14 @@ export async function POST(req: NextRequest) {
       `Details: ${message || "Not provided"}`,
     ].join("\n");
   } else {
-    subject = `New Talent Programme Enquiry — ${name}`;
+    subject = `New website enquiry: ${service || "General"} — ${name}`;
     text = [
-      "Form: Talent Programme Enquiry",
+      "Form: Website contact form",
       `Name: ${name}`,
+      `Company: ${company || "Not provided"}`,
       `Email: ${d.email}`,
       `Phone: ${d.phone || "Not provided"}`,
-      `Programme Interest: ${service || "Not provided"}`,
+      `About: ${service || "Not provided"}`,
       `Message: ${message || "Not provided"}`,
     ].join("\n");
   }

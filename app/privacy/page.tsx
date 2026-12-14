@@ -43,7 +43,7 @@ export default function PrivacyPage() {
             <p>We collect personal data in the following contexts:</p>
             <ul className="mt-3 space-y-2 list-disc list-inside marker:text-emerald-500">
               <li><strong className="text-gray-800">Contact form:</strong> Name, company, email address, phone number, and message content submitted via our contact page.</li>
-              <li><strong className="text-gray-800">Booking form:</strong> Name, company, email address, phone number, preferred availability, and brief description of requirements submitted when requesting a discovery call.</li>
+              <li><strong className="text-gray-800">Booking form:</strong> Name, company, email address, phone number, preferred availability, and brief description of requirements submitted when booking a call.</li>
               <li><strong className="text-gray-800">Direct communications:</strong> Name and email address when you contact us by email or via WhatsApp.</li>
               <li><strong className="text-gray-800">Analytics:</strong> We may collect anonymised usage data (pages visited, session duration, browser type) via privacy-respecting analytics tools. This data is not linked to your identity.</li>
             </ul>
@@ -65,7 +65,7 @@ export default function PrivacyPage() {
             <p>Your personal data is used to:</p>
             <ul className="mt-3 space-y-2 list-disc list-inside marker:text-emerald-500">
               <li>Respond to your enquiry or booking request</li>
-              <li>Schedule and conduct discovery calls or consultations</li>
+              <li>Schedule and hold calls you book with us</li>
               <li>Provide the services you have engaged us for</li>
               <li>Send relevant follow-up communications directly related to your enquiry</li>
               <li>Comply with legal and regulatory obligations</li>
