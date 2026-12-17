@@ -112,8 +112,8 @@ export const FOUNDERS: Founder[] = [
   {
     name: "Uday Kumar Dandaveni",
     initials: "UKD",
-    title: "Co-Founder & CFO",
-    bio: "Leads finance and contributes AI engineering, including emergency detection and the wearable app for IRA CARE.",
+    title: "Co-Founder, CFO & Head of AI",
+    bio: "Leads finance and AI engineering, including emergency detection, AI safety testing and the wearable app for IRA CARE.",
     linkedin: "https://www.linkedin.com/in/uday-ai-engineer",
   },
 ];

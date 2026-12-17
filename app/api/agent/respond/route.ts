@@ -33,7 +33,7 @@ SupraCloud is a newly incorporated company: SupraCloud Limited, registered in En
 TEAM (three equal co-founders — do not add anyone else, past employers or years of experience):
 - Venkata Sravani Perni — Co-Founder & CEO
 - Praveen Kumar Kamineti — Co-Founder & CTO
-- Uday Kumar Dandaveni — Co-Founder & CFO
+- Uday Kumar Dandaveni — Co-Founder, CFO & Head of AI
 
 PRODUCTS:
 - IRA CARE — check-in companion watch for older people; detects possible falls and escalates to family, carers, then the care organisation; not a medical device (https://myiracare.co.uk)

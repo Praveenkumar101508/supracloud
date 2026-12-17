@@ -260,7 +260,7 @@ export const KNOWLEDGE_BASE = [
   {
     tags: ["who are you", "who is", "team", "founders", "company", "about supracloud", "background"],
     answer: () =>
-      `SupraCloud Limited is a newly incorporated, engineer-led AI and IT company in London, company number 17614068. It's run by three co-founders: Venkata Sravani Perni (CEO), Praveen Kumar Kamineti (CTO) and Uday Kumar Dandaveni (CFO). We have no clients yet. You can reach us at rk@supracloud.co.uk.`,
+      `SupraCloud Limited is a newly incorporated, engineer-led AI and IT company in London, company number 17614068. It's run by three co-founders: Venkata Sravani Perni (CEO), Praveen Kumar Kamineti (CTO) and Uday Kumar Dandaveni (CFO and Head of AI). We have no clients yet. You can reach us at rk@supracloud.co.uk.`,
   },
   {
     tags: ["what do you do", "what is supracloud", "explain", "overview", "services"],
