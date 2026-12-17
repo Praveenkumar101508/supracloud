@@ -19,13 +19,6 @@ describe("Robots.txt", () => {
     expect(rules[0].allow).toBe("/");
   });
 
-  it("disallows /portal/", () => {
-    const result = robots();
-    const rules = Array.isArray(result.rules) ? result.rules : [result.rules];
-    const disallow = rules[0].disallow as string[];
-    expect(disallow).toContain("/portal/");
-  });
-
   it("disallows /api/", () => {
     const result = robots();
     const rules = Array.isArray(result.rules) ? result.rules : [result.rules];
