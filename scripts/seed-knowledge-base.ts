@@ -36,7 +36,7 @@ const CHUNKS: Array<{ chunk_id: string; content: string; metadata: Record<string
   // ── Homepage / overview
   {
     chunk_id: "overview-001",
-    content:  "SupraCloud Limited is a newly incorporated (2 December 2026), engineer-led AI and IT company registered in England and Wales, company number 17614068, registered office 68 Creighton Avenue, Upton Park, London E6 3DS. It has no clients, deployments or certifications yet. It offers autonomous AI agents for banking and retail, engineer-screened IT staffing, and enterprise IT consultation. Co-founders: Venkata Sravani Perni (Co-Founder & CEO), Praveen Kumar Kamineti (Co-Founder & CTO), Uday Kumar Dandaveni (Co-Founder & Head of AI Safety).",
+    content:  "SupraCloud Limited is a newly incorporated (2 December 2026), engineer-led AI and IT company registered in England and Wales, company number 17614068, registered office 68 Creighton Avenue, Upton Park, London E6 3DS. It has no clients, deployments or certifications yet. It offers autonomous AI agents for banking and retail, engineer-screened IT staffing, and enterprise IT consultation. Co-founders: Venkata Sravani Perni (Co-Founder & CEO), Praveen Kumar Kamineti (Co-Founder & CTO), Uday Kumar Dandaveni (Co-Founder & CFO).",
     metadata: { source: "/", category: "overview" },
   },
   {
