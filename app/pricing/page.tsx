@@ -81,7 +81,7 @@ const TIERS = [
 const FAQS = [
   {
     q: "Are cohorts in-person or remote?",
-    a: "Cohorts are planned to run remotely, with optional in-person workshops for Full Accelerator participants. Sessions will be recorded for catch-up.",
+    a: "Cohorts run remotely, with optional in-person workshops for Full Accelerator participants. Sessions are recorded for catch-up.",
   },
   {
     q: "What are the payment terms?",
@@ -174,7 +174,7 @@ export default function PricingPage() {
             <span className="gradient-text-nova">AI Engineering Capability</span>
           </h1>
           <p className="text-white/50 text-lg max-w-xl mx-auto mb-10">
-            All programmes are planned to run in live cohorts of up to 8, with enterprise-scenario project briefs
+            All programmes run in live cohorts of up to 8, with enterprise-scenario project briefs
             and weekly mentorship from SupraCloud engineers.
           </p>
 

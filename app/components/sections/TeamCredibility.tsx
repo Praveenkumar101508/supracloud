@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { HolographicCard } from "@/app/components/ui/HolographicCard";
 import { GlowButton } from "@/app/components/ui/GlowButton";
 import { ExternalLink } from "lucide-react";
-import { FOUNDERS } from "@/lib/site";
+import { FOUNDERS, TEAM_INTRO } from "@/lib/site";
 
 function LinkedInIcon({ size = 12 }: { size?: number }) {
   return (
@@ -18,7 +18,7 @@ function LinkedInIcon({ size = 12 }: { size?: number }) {
 const STYLES = [
   { bg: "linear-gradient(135deg, #00F5FF22, #8B5CF622)", border: "rgba(0,245,255,0.3)",  color: "#00F5FF", badge: "CEO" },
   { bg: "linear-gradient(135deg, #8B5CF622, #0070FF22)", border: "rgba(139,92,246,0.3)", color: "#8B5CF6", badge: "CTO" },
-  { bg: "linear-gradient(135deg, #10B98122, #00F5FF22)", border: "rgba(16,185,129,0.3)", color: "#10B981", badge: "AI Safety" },
+  { bg: "linear-gradient(135deg, #10B98122, #00F5FF22)", border: "rgba(16,185,129,0.3)", color: "#10B981", badge: "CFO" },
 ];
 
 const TEAM = FOUNDERS.map((f, i) => ({
@@ -61,7 +61,10 @@ export function TeamCredibility() {
           <h2 className="text-3xl md:text-5xl font-bold text-white mb-4">
             Our team
           </h2>
-          <p className="text-white/40 text-lg max-w-xl mx-auto">
+          <p className="text-white/70 text-lg max-w-xl mx-auto">
+            {TEAM_INTRO}
+          </p>
+          <p className="text-white/40 text-sm max-w-xl mx-auto mt-2">
             Our three founding members are equal co-founders.
           </p>
         </motion.div>

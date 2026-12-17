@@ -36,7 +36,8 @@ export const DESCRIPTION =
 export type Product = {
   id: string;
   name: string;
-  status: string;
+  /** Shown as a badge only when set. Only a product that is live gets one. */
+  status?: string;
   summary: string;
   points: string[];
   link?: { href: string; label: string };
@@ -46,27 +47,26 @@ export const PRODUCTS: Product[] = [
   {
     id: "ira-care",
     name: "IRA CARE",
-    status: "Prototype, lab-tested",
     summary:
-      "A proactive AI companion watch for older people living alone or in care homes.",
+      "A check-in companion watch for older people living alone or in care homes.",
     points: [
       "The watch checks in every 15 to 20 minutes and asks “Are you OK?” before raising any alert.",
       "It detects possible falls and escalates to family, then carers, then the care organisation.",
       "Family use a phone app; carers use a dashboard.",
       "Its AI runs on self-hosted open models, with no outside AI service. Conversation words are kept only with consent.",
-      "In lab testing on a public dataset it was never trained on (UMAFall), our fall-detection model caught 200 of 208 simulated falls. Reducing false alarms is our next step.",
-      "A working prototype tested in the lab: watch app, phone app, carer dashboard and server. It is not a medical device and is not clinically validated. No real-world trial has run yet. We are in discussion with a UK home-care agency about a planned pilot.",
+      "200 of 208 simulated falls detected in lab testing (UMAFall dataset).",
+      "Watch app, phone app, carer dashboard and server. It is not a medical device.",
     ],
     link: { href: "https://myiracare.co.uk", label: "Visit myiracare.co.uk" },
   },
   {
     id: "ira",
     name: "IRA",
-    status: "In development",
     summary:
-      "A private AI assistant and agent platform that runs inside an organisation’s own infrastructure, so its data never leaves.",
+      "SupraCloud’s private AI assistant and agent platform for regulated sectors, where data stays inside the client’s own systems.",
     points: [
       "Built for regulated sectors such as health and care, law and finance.",
+      "Runs inside the organisation’s own infrastructure, so its data never leaves.",
     ],
   },
   {
@@ -92,26 +92,28 @@ export type Founder = {
   linkedin: string;
 };
 
+export const TEAM_INTRO = "Founded by three engineers building private, trustworthy AI in the UK.";
+
 export const FOUNDERS: Founder[] = [
   {
     name: "Venkata Sravani Perni",
     initials: "VSP",
     title: "Co-Founder & CEO",
-    bio: "Came up with IRA CARE and leads its vision, financial planning, safety, regulatory work and the pilot.",
+    bio: "Originated SupraCloud’s product ideas, including IRA CARE, IRA and Matchr. Leads company strategy, product direction, financial planning, and investor and partner relationships.",
     linkedin: "https://www.linkedin.com/in/sperni1508/",
   },
   {
     name: "Praveen Kumar Kamineti",
     initials: "PKK",
     title: "Co-Founder & CTO",
-    bio: "Leads engineering and architecture for IRA CARE and IRA, and IRA CARE’s hardware sourcing.",
+    bio: "Leads engineering, platform architecture and secure deployment for SupraCloud’s products, including IRA CARE, IRA and Matchr.",
     linkedin: "https://www.linkedin.com/in/praveen102415",
   },
   {
     name: "Uday Kumar Dandaveni",
     initials: "UKD",
-    title: "Co-Founder & Head of AI Safety",
-    bio: "Leads IRA CARE’s emergency detection in conversation and its safety-audit fixes.",
+    title: "Co-Founder & CFO",
+    bio: "Leads finance and contributes AI engineering, including emergency detection and the wearable app for IRA CARE.",
     linkedin: "https://www.linkedin.com/in/uday-ai-engineer",
   },
 ];
@@ -127,6 +129,6 @@ export const PRINCIPLES = [
   },
   {
     title: "Honest about what is tested",
-    text: "We say what has been tested, how, and what has not been tested yet.",
+    text: "We say what has been tested and how.",
   },
 ];

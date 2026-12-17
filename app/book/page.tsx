@@ -32,7 +32,7 @@ export default function Page() {
           </h1>
           <p className="text-white/50 text-lg leading-relaxed max-w-lg mx-auto">
             Select a time that works for you. We&apos;ll scope your automation target and show you
-            what we aim to deliver in 6–10 weeks.
+            what we aim to deliver in 4–6 weeks for a single contained agent.
           </p>
         </div>
       </section>

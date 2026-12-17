@@ -286,7 +286,7 @@ export default function RetailClient() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
             {[
-              { icon: <Globe size={18} />,  title: "No Rip-and-Replace",    desc: "Designed to integrate with your existing OMS, WMS, ERP, and loyalty platforms via REST APIs, minimising migration risk. We aim for 6–10 weeks to go-live." },
+              { icon: <Globe size={18} />,  title: "No Rip-and-Replace",    desc: "Designed to integrate with your existing OMS, WMS, ERP, and loyalty platforms via REST APIs, minimising migration risk. Target: 4–6 weeks to go-live for a single contained agent." },
               { icon: <Server size={18} />, title: "10× Peak Scalability Target", desc: "Serverless architecture (AWS Lambda + Redis) designed to auto-scale for Christmas, Easter, and promotional peaks — load-tested against a 10× throughput target before go-live." },
               { icon: <Cpu size={18} />,    title: "GDPR by Design",         desc: "Processing can run within your cloud tenant. PII redaction before LLM calls. UK data residency requirements designed in from day one." },
             ].map((card, i) => (
@@ -331,7 +331,7 @@ export default function RetailClient() {
           <motion.div className="text-center mb-14"
             initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
             <SectionLabel>Delivery Timeline</SectionLabel>
-            <h2 className="text-3xl font-extrabold text-white">From Brief to Live: We Aim for 6–10 Weeks</h2>
+            <h2 className="text-3xl font-extrabold text-white">From Brief to Live: Target 4–6 Weeks</h2>
           </motion.div>
 
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">

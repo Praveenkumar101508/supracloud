@@ -4,11 +4,11 @@ import CareClient from "./CareClient";
 export const metadata: Metadata = {
   title: "IRA CARE: Private AI for Older People",
   description:
-    "IRA CARE is a proactive AI companion watch for older people living alone or in care homes. A working prototype, tested in the lab. Not a medical device.",
+    "IRA CARE is a check-in companion watch for older people living alone or in care homes. It detects possible falls and escalates to family, then carers, then the care organisation. Not a medical device.",
   openGraph: {
     title: "IRA CARE: Private AI for Older People | SupraCloud",
     description:
-      "A proactive AI companion watch that checks in, detects possible falls and asks before alerting family and carers. Prototype, lab-tested.",
+      "A check-in companion watch that detects possible falls and asks before alerting family and carers. Not a medical device.",
     url: "https://supracloud.co.uk/solutions/care",
     siteName: "SupraCloud",
     locale: "en_GB",

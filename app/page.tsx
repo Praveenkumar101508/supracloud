@@ -7,7 +7,6 @@ import Link from "next/link";
 import { HolographicCard } from "./components/ui/HolographicCard";
 import { GlowButton } from "./components/ui/GlowButton";
 import { TrustBadgeRow } from "./components/ui/TrustBadge";
-import { ClientPortalTeaser } from "./components/ui/ClientPortalTeaser";
 import { StickyScrollCTA } from "./components/ui/StickyScrollCTA";
 import { ExitIntentModal } from "./components/ui/ExitIntentModal";
 import { ROICalculator } from "./components/ui/ROICalculator";
@@ -36,16 +35,16 @@ const NovaDemoPreview = dynamic(
 // ── Typewriter ────────────────────────────────────────────────────────────────
 
 const ROTATING_WORDS = [
-  "Banking AI Agents",
-  "Retail Intelligence",
-  "Enterprise Automation",
-  "Compliance-First Systems",
-  "Self-Learning Agents",
+  "private AI for banking",
+  "private AI for retail",
+  "private AI for care",
+  "compliance-first agents",
+  "self-learning agents",
 ];
 
 function TypewriterWord() {
   const [index, setIndex]  = useState(0);
-  const [display, setDisplay] = useState("");
+  const [display, setDisplay] = useState(ROTATING_WORDS[0]);
   const [deleting, setDeleting] = useState(false);
   const timerRef = useRef<NodeJS.Timeout | null>(null);
 
@@ -114,7 +113,7 @@ const SERVICES = [
   {
     icon: "🎓",
     title: "Talent Programme",
-    desc: "Industry-aligned AI engineering pathways — Foundation, Application Engine, Full Accelerator — planned as live cohorts.",
+    desc: "Industry-aligned AI engineering pathways — Foundation, Application Engine, Full Accelerator — taught in live cohorts.",
     href: "/talent/programs",
     variant: "purple" as const,
     tags: ["Live Cohorts", "Real Projects", "Mentored"],
@@ -134,7 +133,7 @@ const SERVICES = [
 const PROCESS = [
   { step: "01", title: "Discovery Call",  desc: "30 minutes, engineer-led. We scope your data, infrastructure, and required outcomes." },
   { step: "02", title: "Architecture",    desc: "We design the agent architecture, RAG pipeline, and integration plan specific to your stack." },
-  { step: "03", title: "Build & Deploy",  desc: "We aim for 6–10 weeks from discovery to production on your cloud tenant." },
+  { step: "03", title: "Build & Deploy",  desc: "Target: 4–6 weeks to production for a single contained agent, deployed on your cloud tenant." },
   { step: "04", title: "Self-Learning",   desc: "Agents are designed to improve from real interactions through feedback loops." },
 ];
 
@@ -300,7 +299,7 @@ export default function HomePage() {
               Our Products
             </h2>
             <p className="text-white/40 text-lg max-w-xl mx-auto">
-              What we have built so far, and exactly where each one stands.
+              Private AI products built by SupraCloud.
             </p>
           </motion.div>
 
@@ -316,12 +315,14 @@ export default function HomePage() {
               >
                 <HolographicCard variant={i === 0 ? "cyan" : i === 1 ? "purple" : "default"} className="h-full p-6 md:p-8" tilt={false}>
                   <div className="flex flex-col h-full">
-                    <span
-                      className="self-start text-[10px] font-bold tracking-wider px-2.5 py-1 rounded-full uppercase mb-4"
-                      style={{ background: "rgba(0,245,255,0.07)", color: "rgba(0,245,255,0.8)", border: "1px solid rgba(0,245,255,0.18)" }}
-                    >
-                      <span className="sr-only">Status: </span>{p.status}
-                    </span>
+                    {p.status && (
+                      <span
+                        className="self-start text-[10px] font-bold tracking-wider px-2.5 py-1 rounded-full uppercase mb-4"
+                        style={{ background: "rgba(0,245,255,0.07)", color: "rgba(0,245,255,0.8)", border: "1px solid rgba(0,245,255,0.18)" }}
+                      >
+                        <span className="sr-only">Status: </span>{p.status}
+                      </span>
+                    )}
                     <h3 className="text-2xl font-bold text-white mb-2">{p.name}</h3>
                     <p className="text-white/70 text-base leading-relaxed mb-4">{p.summary}</p>
                     <ul className={`space-y-2 flex-1 mb-5 ${i === 0 ? "md:columns-2 md:gap-10 md:space-y-0 [&>li]:mb-3 [&>li]:break-inside-avoid" : ""}`}>
@@ -424,7 +425,7 @@ export default function HomePage() {
             <h2 className="text-3xl md:text-5xl font-bold text-white mb-4">
               From Discovery to Production
             </h2>
-            <p className="text-white/40 text-lg">We aim for 6–10 weeks, entirely within your cloud tenant.</p>
+            <p className="text-white/40 text-lg">Target: 4–6 weeks to production for a single contained agent; 3–6 months for multi-agent platforms. Entirely within your cloud tenant.</p>
           </motion.div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -613,9 +614,6 @@ export default function HomePage() {
 
       {/* ── FAQ ── */}
       <FAQSection />
-
-      {/* ── CLIENT PORTAL TEASER ── */}
-      <ClientPortalTeaser />
 
       {/* ── FINAL CTA ── */}
       <FinalCTA />

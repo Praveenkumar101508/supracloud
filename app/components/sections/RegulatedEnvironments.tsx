@@ -14,7 +14,7 @@ const BADGES = [
     icon: "🏛",
     color: "#00F5FF",
     title: "Designed with FCA expectations in mind",
-    desc: "We design agents so every decision can be explained and audit-logged, to support SMCR accountability, Consumer Duty and FCA guidance on AI. This is planned in at the architecture stage, not retrofitted.",
+    desc: "We design agents so every decision can be explained and audit-logged, to support SMCR accountability, Consumer Duty and FCA guidance on AI. This is designed in at the architecture stage, not retrofitted.",
   },
   {
     id: "gdpr",
@@ -30,7 +30,7 @@ const BADGES = [
     icon: "✅",
     color: "#10B981",
     title: "Information security practices",
-    desc: "We plan our development and delivery around recognised information-security controls, and every engagement includes a shared responsibility matrix for your auditors. SupraCloud does not yet hold any security certification.",
+    desc: "We build our development and delivery around recognised information-security controls, and every engagement includes a shared responsibility matrix for your auditors. SupraCloud does not hold a security certification.",
   },
   {
     id: "vendor",

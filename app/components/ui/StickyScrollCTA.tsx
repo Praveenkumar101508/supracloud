@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
 import { track } from "@/lib/posthog";
 
-const STATS = ["Target: 6-week deployment", "Runs in your own tenant", "Engineer-led"];
+const STATS = ["Target: 4–6 weeks to production", "Runs in your own tenant", "Engineer-led"];
 
 export function StickyScrollCTA() {
   const [visible, setVisible] = useState(false);

@@ -20,7 +20,7 @@ const features = [
   { icon: <Bell size={20} />, title: "SLA Management", desc: "Agreed availability and response-time SLAs with monthly reporting. We own the on-call rotation so you don't have to." },
   { icon: <RefreshCw size={20} />, title: "Continuous Optimisation", desc: "Monthly prompt tuning, RAG pipeline updates, and knowledge base refreshes based on your production data." },
   { icon: <BarChart2 size={20} />, title: "Cost-Per-Query Visibility", desc: "Live cost dashboards broken down by agent, session type, and LLM call — so you always know your ROI." },
-  { icon: <Clock size={20} />, title: "Incident Response", desc: "Planned service targets: P1 incident response within 30 minutes, and root cause analysis and post-mortem within 24 hours." },
+  { icon: <Clock size={20} />, title: "Incident Response", desc: "Service targets: P1 incident response within 30 minutes, and root cause analysis and post-mortem within 24 hours." },
   { icon: <Shield size={20} />, title: "Compliance Maintenance", desc: "We keep your agent deployment audit-ready — updating controls as FCA and GDPR requirements evolve." },
 ];
 

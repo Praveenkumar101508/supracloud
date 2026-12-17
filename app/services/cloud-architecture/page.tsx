@@ -4,7 +4,7 @@ import { Cloud, Shield, Zap, CheckCircle, ArrowRight, Server, Lock, TrendingUp }
 
 export const metadata: Metadata = {
   title: "Cloud Architecture for Enterprise AI",
-  description: "AI-ready cloud infrastructure design and migration on AWS and Azure. Multi-tenant, compliant, built to run enterprise AI agents at scale.",
+  description: "AI-ready cloud infrastructure design and migration on AWS and Azure. Multi-tenant, designed with UK GDPR and FCA expectations in mind, built to run enterprise AI agents at scale.",
   openGraph: {
     title: "Cloud Architecture | SupraCloud",
     description: "AI-ready infrastructure design for AWS and Azure — built for regulated enterprise AI deployments.",
@@ -45,7 +45,7 @@ export default function CloudArchitecturePage() {
             </span>
           </h1>
           <p className="text-xl text-gray-400 leading-relaxed max-w-2xl mx-auto mb-10">
-            We design and build the cloud environments that enterprise AI agents need to run at scale — compliant, low-latency, and cost-efficient on AWS and Azure.
+            We design and build the cloud environments that enterprise AI agents need to run at scale — designed with UK GDPR and FCA expectations in mind, low-latency, and cost-efficient on AWS and Azure.
           </p>
           <Link href="/book" className="btn-primary text-base px-8 py-4">
             Book a Discovery Call <ArrowRight size={16} />

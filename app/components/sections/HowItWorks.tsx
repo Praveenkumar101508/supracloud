@@ -4,16 +4,14 @@ import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { HolographicCard } from "@/app/components/ui/HolographicCard";
 import { GlowButton } from "@/app/components/ui/GlowButton";
-import {
-  PhoneCall, Cpu, Rocket, BrainCircuit, BarChart3,
-} from "lucide-react";
+import { PhoneCall, Cpu, Rocket, BrainCircuit } from "lucide-react";
 
 const STEPS = [
   {
     num: "01",
     icon: <PhoneCall size={22} />,
     title: "30-Minute Discovery Call",
-    subtitle: "Engineer-led, zero sales deck",
+    subtitle: "Week 1 · Engineer-led, zero sales deck",
     desc: "An engineer — not an account manager — joins the first call. We scope your data sources, infrastructure, compliance requirements, and define measurable success criteria. You get a realistic technical estimate before the call ends.",
     outputs: ["Scoped agent brief", "Data access map", "Compliance checklist", "Timeline estimate"],
     color: "#00F5FF",
@@ -23,7 +21,7 @@ const STEPS = [
     num: "02",
     icon: <Cpu size={22} />,
     title: "Architecture Design",
-    subtitle: "Inside your perimeter from day one",
+    subtitle: "Weeks 2–3 · Inside your perimeter from day one",
     desc: "We design the agent architecture: RAG pipeline, knowledge base structure, tool definitions, escalation logic, and audit trail schema. All within your cloud tenant. You review and approve before a single line of code is written.",
     outputs: ["Agent architecture doc", "RAG pipeline design", "Integration specs", "Security review"],
     color: "#8B5CF6",
@@ -33,7 +31,7 @@ const STEPS = [
     num: "03",
     icon: <Rocket size={22} />,
     title: "Build & Deploy",
-    subtitle: "Planned for weeks 2–5",
+    subtitle: "Weeks 4–5 · Hardened as it is built",
     desc: "We build, test, and deploy directly into your cloud tenant. Prompt injection hardening, output validation, and compliance logging are part of the build — not a QA phase. We plan a parallel run with your human agents before cutover.",
     outputs: ["Production agent", "Hardening report", "Audit dashboard", "Compliance pack"],
     color: "#10B981",
@@ -42,22 +40,12 @@ const STEPS = [
   {
     num: "04",
     icon: <BrainCircuit size={22} />,
-    title: "Self-Improvement Loops",
-    subtitle: "Designed to improve from feedback",
-    desc: "After go-live, the agent is designed to learn from interactions through structured feedback loops. We monitor deflection, satisfaction scores and escalation patterns, and tune the model on your data without manual retraining cycles.",
-    outputs: ["Weekly deflection reports", "Feedback pipeline", "Satisfaction tracking", "Auto-reranking"],
+    title: "Go Live, Learn & Scale",
+    subtitle: "Week 6 · Production handover, then self-improvement",
+    desc: "Parallel run with your human agents, go/no-go sign-off and handover of the runbook and audit dashboard. After go-live, the agent is designed to learn from interactions through structured feedback loops. We track SLA metrics, hold monthly business reviews and help you expand from a single agent to a multi-agent platform (3–6 months) at your pace.",
+    outputs: ["Runbook & audit dashboard", "Feedback pipeline", "Monthly business review", "Expansion roadmap"],
     color: "#F97316",
     bgGlow: "rgba(249,115,22,0.04)",
-  },
-  {
-    num: "05",
-    icon: <BarChart3 size={22} />,
-    title: "Measure & Scale",
-    subtitle: "From L1 to full multi-agent platform",
-    desc: "We track your SLA metrics, present monthly business reviews, and help you expand agent coverage to new use cases. From a single L1 deflection agent to a multi-agent platform spanning banking, retail, and back-office — at your pace.",
-    outputs: ["Monthly business review", "SLA dashboards", "Expansion roadmap", "New agent specs"],
-    color: "#00F5FF",
-    bgGlow: "rgba(0,245,255,0.04)",
   },
 ];
 
@@ -80,7 +68,7 @@ function ScrollProgressBar() {
         style={{
           scaleX: 1,
           scaleY: scaleX,
-          background: "linear-gradient(to bottom, #00F5FF, #8B5CF6, #10B981, #F97316, #00F5FF)",
+          background: "linear-gradient(to bottom, #00F5FF, #8B5CF6, #10B981, #F97316)",
         }}
       />
 
@@ -215,7 +203,7 @@ export function HowItWorks() {
             </span>
           </h2>
           <p className="text-white/40 text-lg max-w-xl mx-auto">
-            A structured, low-risk path from brief to deployed agent. Our target is six weeks.
+            A structured, low-risk path from brief to deployed agent. Target: 4–6 weeks to production for a single contained agent.
             No 18-month transformation. No rip-and-replace.
           </p>
         </motion.div>
