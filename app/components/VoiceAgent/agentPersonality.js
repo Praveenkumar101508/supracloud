@@ -83,9 +83,6 @@ export const PAGE_SCRIPTS = {
 
   "/book": (name) =>
     `${name ? `${name}, ` : ""}you're booking a discovery call — 30 minutes, engineer-led, no sales pressure. Shall I check available slots for you right now?`,
-
-  "/portal": (name) =>
-    `${name ? `Welcome, ${name}. ` : "Welcome to the SupraCloud client portal. "}The client portal is for existing engagements. To start one, book a discovery call.`,
 };
 
 export const DEFAULT_PAGE_SCRIPT = (name) =>
