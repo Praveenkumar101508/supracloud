@@ -18,7 +18,7 @@ function LinkedInIcon({ size = 12 }: { size?: number }) {
 const STYLES = [
   { bg: "linear-gradient(135deg, #00F5FF22, #8B5CF622)", border: "rgba(0,245,255,0.3)",  color: "#00F5FF", badge: "CEO" },
   { bg: "linear-gradient(135deg, #8B5CF622, #0070FF22)", border: "rgba(139,92,246,0.3)", color: "#8B5CF6", badge: "CTO" },
-  { bg: "linear-gradient(135deg, #10B98122, #00F5FF22)", border: "rgba(16,185,129,0.3)", color: "#10B981", badge: "CFO" },
+  { bg: "linear-gradient(135deg, #10B98122, #00F5FF22)", border: "rgba(16,185,129,0.3)", color: "#10B981", badge: "CFO & Head of AI" },
 ];
 
 const TEAM = FOUNDERS.map((f, i) => ({
