@@ -17,7 +17,7 @@ const SECTIONS = [
   },
   {
     title: "Designed with UK GDPR and FCA Expectations in Mind",
-    body: "Our agent architectures are designed from the ground up for regulated UK environments. Every decision made by an AI agent is designed to be logged with a full, immutable audit trail. Explainable AI outputs, human escalation paths and confidence thresholds are planned into every deployment, not added afterwards.",
+    body: "Our agent architectures are designed from the ground up for regulated UK environments. Every decision made by an AI agent is designed to be logged with a full, immutable audit trail. Explainable AI outputs, human escalation paths and confidence thresholds are designed into every deployment, not added afterwards.",
   },
   {
     title: "Secure Infrastructure Practices",

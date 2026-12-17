@@ -30,10 +30,9 @@ export default function MarketingNav() {
               <Link className="dd-item" href="/careers/training"><i data-lucide="book-open" className="ic"></i><div><div className="lab">Training</div><div className="desc">Industry-standard upskilling programs.</div></div></Link>
             </div>
           </div>
-          <Link className="nav-link plain" href="/portal">Client Portal</Link>
         </div>
         <div className="nav-actions">
-          <Link className="btn-ghost" href="/portal"><i data-lucide="layout-dashboard" style={{width:14,height:14}}></i> Portal</Link>
+          <Link className="btn-ghost" href="/contact"><i data-lucide="mail" style={{width:14,height:14}}></i> Contact</Link>
           <Link className="btn-primary" href="/book">Book a Demo</Link>
         </div>
       </div>

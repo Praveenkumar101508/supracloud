@@ -34,7 +34,7 @@ const tracks = [
 
 const outcomes = [
   "Production-quality portfolio project with architecture documentation",
-  "Planned: CV review by engineers, not template tools",
+  "CV review by engineers, not template tools",
   "Technical mock interview preparation with structured feedback",
   "LinkedIn profile optimised for UK engineering recruiter searches",
   "Placement support and introductions to potential employers where suitable",

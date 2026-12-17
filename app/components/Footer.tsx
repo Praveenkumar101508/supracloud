@@ -35,7 +35,6 @@ const COLS = [
       { label: "About",          href: "/about"    },
       { label: "Contact",        href: "/contact"  },
       { label: "Book a Call",    href: "/book"     },
-      { label: "Client Portal",  href: "/portal"   },
       { label: "Privacy Policy", href: "/privacy"  },
       { label: "Terms",          href: "/terms"    },
       { label: "Security",       href: "/security" },

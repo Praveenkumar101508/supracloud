@@ -12,7 +12,7 @@ const TIERS = [
     id:       "core",
     name:     "Core",
     badge:    null,
-    tagline:  "One agent. One use case. Target: live in your tenant in 6 weeks.",
+    tagline:  "One agent. One use case. Target: live in your tenant in 4–6 weeks.",
     color:    "#00F5FF",
     variant:  "default" as const,
     features: [
@@ -35,13 +35,13 @@ const TIERS = [
     id:       "advanced",
     name:     "Advanced",
     badge:    "Recommended",
-    tagline:  "Multiple agents. Real-time analytics. Quarterly fine-tuning.",
+    tagline:  "Multiple agents with orchestration. Advanced analytics. Quarterly fine-tuning. Target: 3–6 months.",
     color:    "#8B5CF6",
     variant:  "purple" as const,
     features: [
       { label: "Up to 5 autonomous AI agents",               included: true  },
       { label: "RAG pipeline + knowledge base",              included: true  },
-      { label: "FCA and UK GDPR compliance documentation",    included: true  },
+      { label: "FCA and UK GDPR documentation pack",          included: true  },
       { label: "Deployment in your cloud tenant",            included: true  },
       { label: "Advanced analytics + deflection reports",    included: true  },
       { label: "Bi-weekly performance reviews",              included: true  },
@@ -58,7 +58,7 @@ const TIERS = [
     id:       "platform",
     name:     "Platform",
     badge:    "Enterprise",
-    tagline:  "Unlimited agents. Custom SLAs. Dedicated success engineering.",
+    tagline:  "Unlimited agents. Continuous fine-tuning. Custom SLAs. Embedded success engineer.",
     color:    "#10B981",
     variant:  "default" as const,
     features: [
@@ -313,7 +313,7 @@ export function EnterprisePlans() {
           transition={{ delay: 0.4 }}
         >
           <p className="text-xs text-white/22 max-w-2xl mx-auto leading-relaxed">
-            All editions include deployment inside your cloud tenant, full compliance documentation,
+            All editions include deployment inside your cloud tenant, documentation designed with FCA and UK GDPR expectations in mind,
             engineer-led onboarding, and a dedicated technical point of contact.
             Licensing is scoped per engagement following an initial discovery call —
             no obligation to proceed.

@@ -18,7 +18,8 @@ const DEFLECTION = 0.72; // assumption for illustration only, not a measured res
 
 function formatGBP(n: number) {
   if (n >= 1_000_000) return `£${(n / 1_000_000).toFixed(1)}M`;
-  if (n >= 1_000)     return `£${(n / 1_000).toFixed(0)}k`;
+  if (n >= 100_000)   return `£${(n / 1_000).toFixed(0)}k`;
+  if (n >= 1_000)     return `£${(n / 1_000).toFixed(1).replace(/\.0$/, "")}k`;
   return `£${n.toLocaleString()}`;
 }
 

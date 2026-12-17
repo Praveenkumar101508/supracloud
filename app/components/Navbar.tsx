@@ -206,9 +206,6 @@ export default function Navbar() {
 
         {/* Desktop CTAs */}
         <div className="hidden md:flex items-center gap-3">
-          <Link href="/portal" className="text-sm font-semibold px-4 py-2 rounded-lg text-gray-500 hover:text-white transition-colors">
-            Client Portal
-          </Link>
           <Link href="/book"
             className="flex items-center gap-2 text-sm font-bold px-5 py-2.5 rounded-lg text-black transition-all duration-200"
             style={{ background: "#00F5FF", boxShadow: "0 0 20px rgba(0,245,255,0.4)" }}
@@ -250,8 +247,6 @@ export default function Navbar() {
                 <Link href="/contact" onClick={close} className="py-2.5 text-sm font-semibold text-gray-400 hover:text-white transition-colors">Contact</Link>
               </div>
               <div className="pt-4 flex flex-col gap-3">
-                <Link href="/portal" onClick={close} className="text-center py-2.5 rounded-lg text-sm font-semibold text-gray-400 hover:text-white transition-colors"
-                  style={{ border: "1px solid rgba(255,255,255,0.08)" }}>Client Portal</Link>
                 <Link href="/book" onClick={close} className="text-center py-3 rounded-lg text-sm font-bold text-black"
                   style={{ background: "#00F5FF", boxShadow: "0 0 20px rgba(0,245,255,0.4)" }}>Book a Discovery Call</Link>
               </div>

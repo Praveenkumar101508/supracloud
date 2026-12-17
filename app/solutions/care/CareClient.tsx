@@ -50,11 +50,9 @@ const PRINCIPLES = [
 ];
 
 const STATUS = [
-  "A working prototype tested in the lab: watch app, phone app, carer dashboard and server.",
-  "In lab testing on a public dataset it was never trained on (UMAFall), our fall-detection model caught 200 of 208 simulated falls.",
-  "Reducing false alarms is our next step.",
-  "No real-world trial has run yet. We are in discussion with a UK home-care agency about a planned pilot.",
-  "IRA CARE is not a medical device and is not clinically validated.",
+  "Watch app, phone app, carer dashboard and server.",
+  "200 of 208 simulated falls detected in lab testing (UMAFall dataset).",
+  "IRA CARE is not a medical device.",
 ];
 
 export default function CareClient() {
@@ -71,7 +69,7 @@ export default function CareClient() {
 
         <div className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.span className="label-cyan mb-8 inline-flex" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
-            <HeartPulse size={11} /> Our featured product · IRA CARE · {IRA_CARE.status}
+            <HeartPulse size={11} /> Our featured product · IRA CARE
           </motion.span>
 
           <motion.h1
@@ -101,12 +99,12 @@ export default function CareClient() {
             >
               Visit myiracare.co.uk <ArrowRight size={15} />
             </a>
-            <GlowButton href="/contact" variant="outline" size="lg">
-              Talk to Us About the Pilot
+            <GlowButton href="/book" variant="outline" size="lg">
+              Book a Discovery Call
             </GlowButton>
           </motion.div>
 
-          <p className="text-xs text-gray-500">Prototype, lab-tested · Not a medical device · Not clinically validated</p>
+          <p className="text-xs text-gray-500">Not a medical device</p>
         </div>
       </section>
 
@@ -200,8 +198,8 @@ export default function CareClient() {
               <div className="flex items-center gap-3 mb-5">
                 <div className="w-10 h-10 rounded-lg flex items-center justify-center bg-[rgba(139,92,246,0.15)] text-[var(--purple)]"><FlaskConical size={20} /></div>
                 <div>
-                  <SectionLabel>Honest Status</SectionLabel>
-                  <h2 className="text-2xl font-extrabold text-white -mt-2">Where IRA CARE Stands Today</h2>
+                  <SectionLabel>What Has Been Tested</SectionLabel>
+                  <h2 className="text-2xl font-extrabold text-white -mt-2">IRA CARE in the Lab</h2>
                 </div>
               </div>
               <ul className="space-y-3">
@@ -243,7 +241,7 @@ export default function CareClient() {
         <div className="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionLabel>Get Involved</SectionLabel>
           <h2 className="text-4xl font-extrabold text-white mb-4">
-            Interested in the <span className="gradient-text-nova">IRA CARE Pilot?</span>
+            Interested in <span className="gradient-text-nova">IRA CARE?</span>
           </h2>
           <p className="text-gray-400 mb-10">
             If you run a care service or care for someone who lives alone, we&apos;d like to hear from you.

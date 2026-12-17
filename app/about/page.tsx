@@ -7,7 +7,7 @@ const values = [
     icon: <Layers size={28} className="text-emerald-500" />,
     title: "Built for Real Operations",
     description:
-      "We design agents to run in real operations, with audit trails, monitoring and continuous optimisation planned in from day one.",
+      "We design agents to run in real operations, with audit trails, monitoring and continuous optimisation designed in from day one.",
   },
   {
     icon: <ShieldCheck size={28} className="text-emerald-500" />,
@@ -39,7 +39,7 @@ const pillars = [
   {
     icon: <GraduationCap size={24} className="text-emerald-500" />,
     title: "Talent Pipeline",
-    desc: "Planned training programmes, placement year partnerships and graduate internships for future AI engineers.",
+    desc: "Training programmes, placement year partnerships and graduate internships for future AI engineers.",
     href: "/talent/programs",
   },
 ];
@@ -154,7 +154,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {PRODUCTS.map((p) => (
               <div key={p.name} className="bg-slate-50 rounded-xl p-7 border border-slate-100 flex flex-col">
-                <p className="text-xs font-semibold text-emerald-700 mb-2"><span className="sr-only">Status: </span>{p.status}</p>
+                {p.status && <p className="text-xs font-semibold text-emerald-700 mb-2"><span className="sr-only">Status: </span>{p.status}</p>}
                 <h3 className="text-base font-bold text-gray-900 mb-2">{p.name}</h3>
                 <p className="text-sm text-gray-500 leading-relaxed flex-1">{p.summary}</p>
                 {p.id === "ira-care" && (

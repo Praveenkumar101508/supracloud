@@ -77,10 +77,6 @@ export default function BookingSystem({
         <p className="text-slate-400 text-sm leading-relaxed max-w-sm mx-auto">
           Check your inbox — a confirmation is on its way. We&apos;ll reply within 1 business day with your calendar invite and Google Meet link.
         </p>
-        <p className="text-slate-500 text-xs mt-4">
-          Upon completion of the demo, your SupraCloud Delivery Report will be available in the{" "}
-          <a href="/portal" className="text-emerald-400 hover:underline">Supracloud Client Portal</a>.
-        </p>
       </div>
     );
   }

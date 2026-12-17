@@ -67,13 +67,13 @@ export const PAGE_SCRIPTS = {
     `${name ? `${name}, ` : ""}our Graduate Internship is designed for early-career engineers to work on AI delivery projects. Applications are reviewed on a rolling basis.`,
 
   "/careers/internships": (name) =>
-    `${name ? `${name}, ` : ""}you're looking at our Graduate Internship programme. Planned tracks in Data, AI/ML, Cloud & Platform and QA engineering. You can register your interest now.`,
+    `${name ? `${name}, ` : ""}you're looking at our Graduate Internship programme. Tracks in Data, AI/ML, Cloud & Platform and QA engineering. You can register your interest now.`,
 
   "/careers/training": (name) =>
-    `${name ? `${name}, ` : ""}our training programmes are planned as live cohorts of up to eight — Foundation at eight weeks, Application Engine at twelve, the Full Accelerator, and closed Enterprise cohorts for in-house teams. Which track interests you?`,
+    `${name ? `${name}, ` : ""}our training programmes run as live cohorts of up to eight — Foundation at eight weeks, Application Engine at twelve, the Full Accelerator, and closed Enterprise cohorts for in-house teams. Which track interests you?`,
 
   "/privacy": (name) =>
-    `${name ? `${name}, you're ` : "You're "}reading our Privacy Policy. We keep data handling lean and compliant. Any questions?`,
+    `${name ? `${name}, you're ` : "You're "}reading our Privacy Policy. We keep data handling lean and designed with UK GDPR in mind. Any questions?`,
 
   "/terms": (name) =>
     `${name ? `${name}, you're ` : "You're "}reviewing our Terms of Service. Written in plain English. If anything isn't clear, just ask.`,
@@ -85,7 +85,7 @@ export const PAGE_SCRIPTS = {
     `${name ? `${name}, ` : ""}you're booking a discovery call — 30 minutes, engineer-led, no sales pressure. Shall I check available slots for you right now?`,
 
   "/portal": (name) =>
-    `${name ? `Welcome, ${name}. ` : "Welcome to the SupraCloud client portal. "}The portal is coming soon — it will let clients track projects, view scheduled sessions, and access resources.`,
+    `${name ? `Welcome, ${name}. ` : "Welcome to the SupraCloud client portal. "}The client portal is for existing engagements. To start one, book a discovery call.`,
 };
 
 export const DEFAULT_PAGE_SCRIPT = (name) =>
@@ -233,7 +233,7 @@ export const KNOWLEDGE_BASE = [
   {
     tags: ["consultation", "consulting", "advice", "strategy", "architecture", "roadmap"],
     answer: () =>
-      `Our Enterprise IT Consultation engagements are planned at 4 to 12 weeks and designed to produce a concrete technical blueprint your team can execute — or we execute it for you. We focus on regulated industries.`,
+      `Our Enterprise IT Consultation engagements run 4 to 12 weeks and designed to produce a concrete technical blueprint your team can execute — or we execute it for you. We focus on regulated industries.`,
   },
   {
     tags: ["internship", "graduate", "student", "university", "programme", "training", "learn"],
@@ -258,7 +258,7 @@ export const KNOWLEDGE_BASE = [
   {
     tags: ["case study", "proof", "work", "portfolio", "results", "example"],
     answer: (name) =>
-      `To be upfront${name ? `, ${name}` : ""}: SupraCloud is a newly incorporated company, so we don't have client case studies or results to share yet. Our products are IRA CARE (a lab-tested prototype), IRA (in development) and Matchr (live). Happy to walk you through our approach on a discovery call.`,
+      `To be upfront${name ? `, ${name}` : ""}: SupraCloud is a newly incorporated company, so we don't have client case studies or results to share yet. Our products are IRA CARE (a check-in companion watch for older people), IRA (our private AI assistant and agent platform for regulated sectors) and Matchr (live). Happy to walk you through our approach on a discovery call.`,
   },
   {
     tags: ["who are you", "who is", "team", "founders", "company", "about supracloud", "background"],
@@ -278,6 +278,6 @@ export const KNOWLEDGE_BASE = [
   {
     tags: ["ira care", "matchr", "your products", "what products"],
     answer: () =>
-      `SupraCloud has three products: IRA CARE, a lab-tested prototype (myiracare.co.uk); IRA, which is in development; and Matchr, which is live at matchr.info.`,
+      `SupraCloud has three products: IRA CARE, a check-in companion watch for older people (myiracare.co.uk); IRA, our private AI assistant and agent platform for regulated sectors; and Matchr, which is live at matchr.info.`,
   },
 ];

@@ -18,7 +18,7 @@ const roles = [
 const whatYouGet = [
   "Paid UK internship — competitive day rate or monthly salary",
   "Real production project ownership from week two",
-  "Planned: weekly 1:1 mentoring with a SupraCloud engineer",
+  "Weekly 1:1 mentoring with a SupraCloud engineer",
   "Introductions to potential employers where suitable",
   "Portfolio project with architecture documentation",
   "Reference letter and performance assessment on completion",
@@ -53,7 +53,7 @@ export default function InternshipsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-14">
             <p className="text-xs font-semibold uppercase tracking-widest text-emerald-600 mb-3">Register Interest</p>
-            <h2 className="text-3xl font-bold text-gray-900">Planned Internship Tracks</h2>
+            <h2 className="text-3xl font-bold text-gray-900">Internship Tracks</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             {roles.map((role) => (
