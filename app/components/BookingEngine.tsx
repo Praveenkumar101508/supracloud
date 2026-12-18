@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useMemo } from "react";
+import { useState, useEffect } from "react";
 import { CheckCircle, Calendar, Clock, Video, ChevronRight, Loader2, AlertCircle } from "lucide-react";
 
 interface SlotInfo {
@@ -81,7 +81,12 @@ export default function BookingEngine({ onClose }: BookingEngineProps) {
     displayTime: string;
   } | null>(null);
 
-  const dates = useMemo(() => generateDateOptions(), []);
+  // Dates depend on the visitor's clock and time zone, so they are computed
+  // in the browser after mount rather than during server rendering.
+  const [dates, setDates] = useState<DateOption[]>([]);
+  useEffect(() => {
+    setDates(generateDateOptions());
+  }, []);
 
   useEffect(() => {
     if (!selectedDate) return;
@@ -180,6 +185,14 @@ export default function BookingEngine({ onClose }: BookingEngineProps) {
             </div>
           </div>
           <div className="grid grid-cols-5 gap-2">
+            {dates.length === 0 &&
+              Array.from({ length: 10 }, (_, i) => (
+                <div
+                  key={i}
+                  aria-hidden="true"
+                  className="h-[88px] rounded-xl border border-white/10 bg-white/[0.02] animate-pulse"
+                />
+              ))}
             {dates.map((d) => (
               <button
                 key={d.value}
