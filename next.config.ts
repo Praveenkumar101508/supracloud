@@ -31,7 +31,7 @@ function buildCsp(): string {
       "https://generativelanguage.googleapis.com",
       "https://oauth2.googleapis.com",
       "https://www.googleapis.com",
-      "https://o*.ingest.sentry.io",
+      "https://*.ingest.sentry.io",
       "https://www.googletagmanager.com",
       "https://www.google-analytics.com",
       "https://region1.google-analytics.com",
